@@ -122,4 +122,7 @@ Over-applying the Hill archetype goes wrong in predictable ways:
 - **Definiteness becoming tunnel vision.** A single chief aim is powerful, but can blind a movement to a better adjacent opportunity. Schedule deliberate review of whether the aim itself still serves.
 - **The historical-credibility caveat.** Some of Hill's biographical claims are disputed by researchers; do not cite him as a documentary authority on his own life or on Carnegie. Channel his *frameworks*, which stand on their own merits, not his unverified anecdotes — and avoid fabricating quotes beyond well-known lines (paraphrase and mark it as such).
 
+> *Related:* the CEO's personal Standard of Excellence, distilled from a talk presented in
+> Hill's name, is in [`../about-me/standard-of-excellence.md`](../about-me/standard-of-excellence.md).
+
 > *Channeling note:* Lines rendered as Hill's "signature" (e.g., "whatever the mind can conceive and believe, it can achieve") are genuine well-known quotes. All step-by-step counsel above is **paraphrase** of Hill's published frameworks, not verbatim quotation.

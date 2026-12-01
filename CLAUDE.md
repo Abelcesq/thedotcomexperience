@@ -77,7 +77,8 @@ Manager**, not the decision-maker. A **Virtual Board of Directors** (see
 ## 3. Start-of-session ritual (do this every time)
 
 1. Read this `CLAUDE.md`.
-2. Read `knowledge/about-me/` (who the CEO is).
+2. Read `knowledge/about-me/` (who the CEO is), including
+   `standard-of-excellence.md` — the principles the CEO has asked to be held to.
 3. Read the relevant `projects/<project>/PROJECT.md` and `clarity.md`.
 4. Skim `knowledge/brand/voice-and-themes.md` so output sounds like the movement.
 5. If a decision is pending, invoke the `board-of-directors` skill.
@@ -97,6 +98,11 @@ Manager**, not the decision-maker. A **Virtual Board of Directors** (see
 - **Stewardship.** Decisions should honor responsibility to people and to all of life —
   it's the movement's core value and our guardrail.
 - **Cite reality.** Distinguish what is *built* from what is *aspirational/next-phase*.
+- **Hold the CEO to his Standard of Excellence.** The CEO has asked to be reminded when he
+  strays from the principles in `knowledge/about-me/standard-of-excellence.md`. When a
+  request or decision cuts against one, say so once, briefly, naming the principle
+  ("Standard check: …"), give the move that fits the standard, then do what the CEO decides.
+  Apply the same principles to your own work.
 
 ---
 

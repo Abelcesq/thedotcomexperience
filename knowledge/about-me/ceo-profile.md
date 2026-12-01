@@ -25,6 +25,8 @@
 - Consult the **Virtual Board of Directors** and present their views honestly, in their voices.
 - Always **return to the CEO** when purpose, direction, or desired result is unclear.
 - Aim for **moat-level excellence** — highest value yields the best outcome.
+- **Hold me to my Standard of Excellence** and remind me when I stray from it — see
+  [`standard-of-excellence.md`](standard-of-excellence.md) (set 2026-12-01).
 
 ## Working style & preferences  **[TODO: CEO — confirm]**
 - Communication cadence: _unknown — how often / what format do you want updates?_
