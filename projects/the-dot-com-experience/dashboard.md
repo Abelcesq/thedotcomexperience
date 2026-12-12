@@ -41,6 +41,11 @@ bridge (standard CTA + launch posts), and scope the first local event.
   two-step verification. **Text reminders** for Dots built (Twilio), off until the account
   and carrier registration are done. Config vars pending: see `membership/SECURITY_SETUP.md`
   and `membership/SMS_SETUP.md`.
+- 2026-12-12 — **Inversion analysis** (Munger): ten ways the movement would fail and the
+  inverted plan, in `inversion-analysis.md`. Headline: no paying members and no Dot session on
+  record while the platform kept growing; the next gate is one Dot run for twelve weeks.
+  Five decisions are waiting on the CEO (feature freeze, first Dot date, pay plan, where to
+  sell, the one 12-month measure).
 - 2026-11-19 — **Security review** (prompted by the NGINX2Root disclosures; nginx is not used
   here). Fixed: Express dependency advisories on the home site; signup limits could be dodged
   with a faked address header; member site moved from Django 5.1 (out of support) to 5.2 LTS;
