@@ -51,7 +51,7 @@ The second analysis is a good scaling plan. Its weakness is where it starts: it 
 | Worker classification and franchise law | Item 11 |
 | A replication test: a new Dot fills in under 30 days without the founder | Gate 2 |
 | A short filter of questions to run before each decision | Section 8 |
-| *From the full version:* "strict anti-solicitation rules" in every session | Item 3, and decision 7 |
+| *From the full version:* "strict anti-solicitation rules" in every session | Item 3; done 2026-12-14 (Code item 4) |
 | *From the full version:* rewards for Hosts that are not cash (retreats, recognition) | Item 3 |
 | *From the full version:* an estimate that fees alone top out near $6 billion | Section 5 and item 12 |
 | *From the full version:* settle the legal structure before a third city | Item 11 |
@@ -227,15 +227,15 @@ For each: why it kills, what makes it a live risk today, and the inversion. Item
 - **Why it kills:** pay for sign-ups and you get recruiters instead of practitioners, in the
   shape regulators and journalists look for. Pay nothing and the best Hosts burn out within
   months, or conclude they are doing the work while someone else collects the fee.
-- **Live today:** a multi-level pay plan is designed. Code of Conduct item 4 bars promoting
-  anything *not related to* the Dot Experience, which permits promoting the Dot Experience
-  itself during a session.
+- **Live today:** a multi-level pay plan is designed. (Code of Conduct item 4 permitted
+  promoting the Dot Experience during a session until 2026-12-14, when the CEO restored the
+  complete ban.)
 - **Invert:** never pay for recruiting. Pay a Host from the fees of members in their own Dot
   who have stayed 90 days or more, and nothing from anyone else's room. Regional roles, when
   they exist, are salaried jobs, not commissions on the people beneath them. Add rewards
   that are not cash: training, recognition, a yearly gathering for Hosts whose members stay.
   Keep sessions free of all selling, ours included; the second analysis asks for the same
-  ("strict anti-solicitation rules"), which means restoring a complete ban in Code item 4.
+  ("strict anti-solicitation rules"). Code item 4 now says so.
   Nothing is paid until counsel has reviewed it.
 
 ### 4. Offer nothing the room cannot get without you *(new)*
@@ -395,8 +395,9 @@ The first five were put on 2026-12-12 and are still open.
    stayed 90 days or more.*
 6. **What the $100 buys** that a room cannot arrange for itself (item 4). This is the moat,
    and only the CEO can define it.
-7. **Code of Conduct item 4:** restore a complete ban on selling during a session, including
-   promotion of The Dot Com Experience itself? Both analyses call for it.
+7. ~~**Code of Conduct item 4:** restore a complete ban on selling during a session.~~
+   **Decided 2026-12-14: restored.** The item now reads "no selling, recruiting, or promoting
+   anything during a Dot session."
 
 The second of these unblocks the rest. Three versions of this analysis are knowledge; the
 first Dot is the activity.
