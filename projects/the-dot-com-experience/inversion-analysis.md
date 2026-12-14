@@ -3,8 +3,8 @@
 > Requested by the CEO on 2026-12-12: study Charlie Munger's inversion, find what would
 > guarantee failure, invert it into what to focus on, and aim the movement as close to
 > $100 billion a year in revenue as it can get.
-> **Version 2, 2026-12-13:** merged with a second inversion analysis the CEO supplied. Section 2
-> sets the two side by side.
+> **Version 3, 2026-12-14:** merged with a second inversion analysis the CEO supplied, first in
+> short form (version 2, 2026-12-13) and then in full. Section 2 sets the two side by side.
 > Prepared by Claude (PM). No sugar-coating, per `CLAUDE.md`. Market figures are sourced at the end.
 
 ---
@@ -51,25 +51,42 @@ The second analysis is a good scaling plan. Its weakness is where it starts: it 
 | Worker classification and franchise law | Item 11 |
 | A replication test: a new Dot fills in under 30 days without the founder | Gate 2 |
 | A short filter of questions to run before each decision | Section 8 |
+| *From the full version:* "strict anti-solicitation rules" in every session | Item 3, and decision 7 |
+| *From the full version:* rewards for Hosts that are not cash (retreats, recognition) | Item 3 |
+| *From the full version:* an estimate that fees alone top out near $6 billion | Section 5 and item 12 |
+| *From the full version:* settle the legal structure before a third city | Item 11 |
 
 **Where I disagree with it**
 
-1. **"Tiered leadership rewards" as the answer to burnout.** It quotes Munger on incentives to
-   justify paying leaders as their hub grows. Pay tied to growth, through tiers, is pay for
-   recruiting. That is the structure most likely to end this movement (item 3). The cure for
-   burnout is pay tied to members *staying*, in the Host's own room, one level deep.
+1. **"Tiered leadership rewards" and "commission structures" as the answer to burnout.** It
+   quotes Munger on incentives to justify paying leaders as their hub grows. Pay tied to
+   growth, through tiers, is pay for recruiting, the structure most likely to end this
+   movement (item 3). The analysis argues against itself here: its own second point names
+   "MLM pitch-fests" as a brand-killer and demands strict anti-solicitation rules. The cure
+   for burnout is pay tied to members *staying*, in the Host's own room, one level deep,
+   plus the non-cash rewards it also suggests.
 2. **"Peer hot-seats" in a room of 20 to 40.** Putting one person on the spot before a large
    group, run by a volunteer, is the format most associated with harm and with high-control
    groups. It also contradicts Code of Conduct item 3 (no unsolicited advice, fixing or
    debating). And 90 minutes among 30 people is three minutes each.
-3. **Its numbers.** "Pure B2C caps out around $4–5 billion" has no source. "10,000 members in
-   one city before a second city" would mean $12 million a year from Sacramento first, which
-   sets the bar years out for no stated reason. And 8,333 cities of 10,000 members needs 1% of
-   every resident in a city of a million to pay $1,200 a year; the world has only several
-   hundred cities that large. I kept the direction and dropped the figures.
+3. **"10,000 members in one city before a second city."** That means $12 million a year from
+   Sacramento first, which sets the bar years out for no stated reason. I use its better
+   test instead: a new Dot fills in under 30 days without the founder.
+4. **"Standardize the charter for international expansion from day one."** There is no first
+   Dot yet. This is the premature building its own sixth point warns against.
+
+**A correction to version 2.** I wrote that its cap on fee revenue "has no source". The full
+version shows the reasoning: fewer than 500 metro areas can sustain 10,000 members at $100 a
+month, and 500 × 10,000 × $1,200 is $6 billion. Both inputs are assumptions, but the logic
+is sound and it agrees with section 5. It also means the analysis's own headline arithmetic
+(8,333 cities of 10,000) is refuted by its fourth point.
 
 One open point: the second analysis assumes Thursday meetings. The member platform lets each
 Dot choose its night. If Thursday is now the rule, tell me and I will make it one.
+
+The full version also quotes a principle of the CEO's: knowledge without activity is like
+pouring water over a rock. It is not yet recorded in `knowledge/`; it is used in item 2
+below as quoted, and should be added there once the CEO confirms the wording.
 
 ---
 
@@ -166,8 +183,10 @@ The actual rate for a Dot is unknown until the first one runs; the second analys
 
 ### Conclusion
 
-Fees alone cannot reach $100 billion. A company that size in this field would be a new kind
-of institution, with the membership at the centre and other engines around it:
+Fees alone cannot reach $100 billion. The second analysis puts the ceiling for fees at full
+price near $6 billion a year (500 metro areas × 10,000 members × $1,200), about one
+seventeenth of the goal. A company the size of the goal would be a new kind of institution,
+with the membership at the centre and other engines around it:
 
 - prices set to local incomes, with a lower-cost digital tier;
 - programs sold to employers, per seat;
@@ -197,21 +216,27 @@ For each: why it kills, what makes it a live risk today, and the inversion. Item
 - **Why it kills:** a member who misses two weeks and finds nothing in their life has changed
   cancels. Cancellations then outrun every new sign-up (section 5).
 - **Live today:** no session format exists, so nothing yet guarantees a result.
-- **Invert:** every session ends with each person stating one concrete commitment for the
-  week, paired with a partner who will check on it, and opens with a report on last week's.
-  Track kept commitments and monthly cancellations from the first night.
+- **Invert:** make the Dot a place where people act, not a place where they are inspired.
+  The CEO's own principle, as quoted in the second analysis, is that knowledge without
+  activity is like pouring water over a rock. Every session ends with each person stating
+  one concrete commitment for the week, paired with a partner who will check on it, and opens
+  with a report on last week's. Track kept commitments and monthly cancellations from the
+  first night.
 
 ### 3. Get the incentives wrong, in either direction *(revised)*
 - **Why it kills:** pay for sign-ups and you get recruiters instead of practitioners, in the
-  shape regulators and journalists look for. Pay nothing and the best Hosts burn out, or
-  conclude they are doing the work while someone else collects the fee.
+  shape regulators and journalists look for. Pay nothing and the best Hosts burn out within
+  months, or conclude they are doing the work while someone else collects the fee.
 - **Live today:** a multi-level pay plan is designed. Code of Conduct item 4 bars promoting
   anything *not related to* the Dot Experience, which permits promoting the Dot Experience
   itself during a session.
 - **Invert:** never pay for recruiting. Pay a Host from the fees of members in their own Dot
   who have stayed 90 days or more, and nothing from anyone else's room. Regional roles, when
-  they exist, are salaried jobs, not commissions on the people beneath them. Keep sessions
-  free of all selling, ours included. Nothing is paid until counsel has reviewed it.
+  they exist, are salaried jobs, not commissions on the people beneath them. Add rewards
+  that are not cash: training, recognition, a yearly gathering for Hosts whose members stay.
+  Keep sessions free of all selling, ours included; the second analysis asks for the same
+  ("strict anti-solicitation rules"), which means restoring a complete ban in Code item 4.
+  Nothing is paid until counsel has reviewed it.
 
 ### 4. Offer nothing the room cannot get without you *(new)*
 - **Why it kills:** this is Munger's moat question. Twelve people who trust each other and a
@@ -225,8 +250,9 @@ For each: why it kills, what makes it a live risk today, and the inversion. Item
 
 ### 5. Leave the format unwritten and let Hosts improvise *(revised)*
 - **Why it kills:** a Dot that works only when Abel leads it is a practice, not a movement.
-  And untrained Hosts improvising produce amateur therapy, sales pitches or small cults, under
-  your name.
+  And untrained Hosts improvising produce amateur therapy, sales pitches, small cults or
+  dull book clubs, under your name. One recording of one bad meeting travels further than a
+  thousand good ones.
 - **Live today:** no written session format; the roadmap's "make the method concrete" gate is unmet.
 - **Invert:** write the Dot as a score any trained member can follow: what happens in each
   part of the 90 minutes and how the weeks build. Have someone else host from the page.
@@ -279,7 +305,8 @@ For each: why it kills, what makes it a live risk today, and the inversion. Item
 
 ### 11. Leave legal and ownership loose *(revised)*
 - **Why it kills:** these are the failures that arrive from outside at the moment the
-  business starts to succeed.
+  business starts to succeed. One class action over how Hosts are paid, or one regulator's
+  freeze in a large market, can take years of cash with it.
 - **Live today:**
   - the pay plan is unreviewed;
   - a paid Host doing the core work of the business may be an employee under California's
@@ -290,13 +317,14 @@ For each: why it kills, what makes it a live risk today, and the inversion. Item
   - the brand runs as a trade name of WC Services LLC, so a claim against one reaches the other;
   - whether "The Dot Com Experience" and "The DotX" can be protected as trademarks is unknown.
 - **Invert:** the CEO is the lawyer; this is his circle. Separate entity, trademark clearance,
-  and employment and franchise counsel on the Host arrangement before anyone is paid. Billing
-  stays central, as it is now, so no leader ever handles money. International charters can
-  wait until there is a second country.
+  and employment and franchise counsel on the Host arrangement before anyone is paid. The
+  full multi-state structure is settled before a third city opens. Billing stays central, as
+  it is now, so no leader ever handles money. International charters can wait until there is
+  a second country.
 
 ### 12. Mistake the $100 membership for the whole business *(new)*
-- **Why it kills:** one price for one product has a ceiling far below the ambition, and most
-  of the world cannot pay $1,200 a year.
+- **Why it kills:** one price for one product has a ceiling far below the ambition (about $6
+  billion by the second analysis's estimate), and most of the world cannot pay $1,200 a year.
 - **Live today:** the stated model in `clarity.md` is merchandise and licensing; the built
   model is a single membership. Neither is yet earning.
 - **Invert:** treat the membership as the flywheel and add the other engines in section 5 in
@@ -367,6 +395,11 @@ The first five were put on 2026-12-12 and are still open.
    stayed 90 days or more.*
 6. **What the $100 buys** that a room cannot arrange for itself (item 4). This is the moat,
    and only the CEO can define it.
+7. **Code of Conduct item 4:** restore a complete ban on selling during a session, including
+   promotion of The Dot Com Experience itself? Both analyses call for it.
+
+The second of these unblocks the rest. Three versions of this analysis are knowledge; the
+first Dot is the activity.
 
 ---
 
@@ -392,4 +425,8 @@ Notes on the figures:
 - The points on employment and franchise law flag questions for counsel; they are not legal advice.
 - Munger's ideas are paraphrased from his published talks; the board profile is in
   `knowledge/board-of-directors/charlie-munger.md`.
-- The second analysis was supplied by the CEO on 2026-12-13; its author is not recorded here.
+- The second analysis was supplied by the CEO on 2026-12-13 (short form) and 2026-12-14 (full);
+  its author is not recorded here. Its figures (500 metro areas, 10,000 members a city,
+  $100–$300 per corporate seat, 10–15% monthly cancellations) are its assumptions and were
+  not checked. It ends with a link to a video of Munger on inversion, which could not be
+  opened from this workspace.

@@ -41,6 +41,10 @@ bridge (standard CTA + launch posts), and scope the first local event.
   two-step verification. **Text reminders** for Dots built (Twilio), off until the account
   and carrier registration are done. Config vars pending: see `membership/SECURITY_SETUP.md`
   and `membership/SMS_SETUP.md`.
+- 2026-12-14 — **Inversion analysis, version 3**: the full second analysis merged. Adds its
+  $6 billion ceiling estimate for fees, non-cash Host rewards, a complete in-session selling
+  ban and legal structure before a third city. Seven decisions waiting on the CEO; the date
+  of the first Dot unblocks the rest.
 - 2026-12-13 — **Inversion analysis, version 2**: merged with a second analysis the CEO
   supplied. Now twelve failure modes; adds retention arithmetic, the moat question (what the
   $100 buys that a room cannot arrange itself), Host burnout, and employment/franchise flags.
