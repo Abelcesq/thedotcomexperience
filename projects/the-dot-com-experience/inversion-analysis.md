@@ -387,7 +387,8 @@ Munger's own limit applies: his job is to make the bet honest, not to forbid the
 The first five were put on 2026-12-12 and are still open.
 
 1. **Freeze features** on both sites until Gate 1 is passed, security and legal fixes excepted?
-2. **Week one of the first Dot:** what date, where, and who are the first eight to twelve people?
+2. **Week one of the first Dot:** estimated start **2027-02-01** (CEO, 2026-12-15). Still open:
+   where, and who are the first eight to twelve people?
 3. **Host pay:** replace the multi-level design with a single-level share of fees from a
    Host's own long-staying members, subject to counsel?
 4. **Selling:** take payment only where a Dot is meeting, and a free founding list elsewhere?

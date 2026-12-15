@@ -41,6 +41,9 @@ bridge (standard CTA + launch posts), and scope the first local event.
   two-step verification. **Text reminders** for Dots built (Twilio), off until the account
   and carrier registration are done. Config vars pending: see `membership/SECURITY_SETUP.md`
   and `membership/SMS_SETUP.md`.
+- 2026-12-15 — **First Dot: estimated start 2027-02-01** (CEO). Activity narrative drafted for
+  a California exemption application (FTB Form 3500, Part II, item 7); which entity is filing
+  is not yet recorded here.
 - 2026-12-14 — **Inversion analysis, version 3**: the full second analysis merged. Adds its
   $6 billion ceiling estimate for fees, non-cash Host rewards, a complete in-session selling
   ban and legal structure before a third city. Seven decisions waiting on the CEO; the date
