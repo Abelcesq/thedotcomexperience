@@ -22,7 +22,7 @@ Don't use the busy podcasting template. In MailerLite: **Start from scratch → 
 >   and stewardship. We are mind, body, and spirit, and all three are worth tending.
 > • A community of kindred minds — a home on Skool for people who take these questions
 >   seriously. Meet others, share the journey, and belong.
-> • Real, in-person experiences — monthly gatherings built on genuine trust and stewardship.
+> • Real, in-person experiences — weekly gatherings built on genuine trust and stewardship.
 >   The heart of the movement.
 >
 > The community lives on Skool — come inside.
@@ -96,7 +96,7 @@ A home on Skool for people who take these questions seriously. Meet others on th
 share the journey, and belong to something real.
 
 **03 · Real, in-person experiences**
-Monthly gatherings built on genuine trust and stewardship — for each other and for the world
+Weekly gatherings built on genuine trust and stewardship — for each other and for the world
 around us. This is the heart of the movement.
 
 ---

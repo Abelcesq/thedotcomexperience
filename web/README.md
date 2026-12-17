@@ -26,7 +26,7 @@ Primary CTA → **/community** (`community.html`), which holds the Skool, Facebo
 ## Built-in AI discoverability (Step 6 — done)
 - Semantic HTML5 (`<header>`, `<section>`, `<article>`, `<footer>`, one `<h1>`).
 - Unique `<title>` + `<meta name="description">`; Open Graph + Twitter cards.
-- `<link rel="canonical">`; JSON-LD `Organization` schema (founder, slogan, Skool as `sameAs`).
+- `<link rel="canonical">`; JSON-LD `Organization` schema (slogan, Skool and social accounts as `sameAs`; no founder, by the CEO's choice).
 - `llms.txt`, `robots.txt` (AI bots allowed), `sitemap.xml`.
 
 ## How to preview locally
