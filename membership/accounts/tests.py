@@ -173,8 +173,10 @@ class FooterTests(TestCase):
 
     def test_top_and_bottom_banners_carry_the_full_name_and_no_founder_link(self):
         page = self.client.get(reverse("account_login"))
-        brand = 'The Dot Com Experience <span class="bdot" aria-hidden="true"></span> The DotX</a>'
-        self.assertContains(page, brand, count=2)          # header and footer
+        # top banner: the short name only; bottom banner: the short name with the full name under it
+        self.assertContains(page, '<a class="brand" href="https://www.thedotx.com/">The DotX</a>', count=1)
+        self.assertContains(page, '<span class="b1">The DotX</span> <span class="b2">The Dot Com Experience</span></a>', count=1)
+        self.assertNotContains(page, 'class="bdot"')
         self.assertNotContains(page, ">Founder<")
         self.assertNotContains(page, "abelcalderon.com")
 
