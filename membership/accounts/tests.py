@@ -166,7 +166,7 @@ class FooterTests(TestCase):
             page = self.client.get(url, follow=True)
             for link in ("https://www.skool.com/the-dot-comp-experience-1714/about",
                          "https://www.facebook.com/thedotcomexperience",
-                         "https://www.instagram.com/thedotcomexperience",
+                         "https://www.instagram.com/the_dotx",
                          "https://x.com/thedotcomexp"):
                 self.assertContains(page, f'href="{link}"', msg_prefix=url)
             self.assertNotContains(page, "<b>·</b>")
@@ -187,7 +187,7 @@ class FooterTests(TestCase):
         section = page[page.index('id="social"'):page.index('class="closing"')]
         for link in ("https://www.skool.com/the-dot-comp-experience-1714/about",
                      "https://www.facebook.com/thedotcomexperience",
-                     "https://www.instagram.com/thedotcomexperience",
+                     "https://www.instagram.com/the_dotx",
                      "https://x.com/thedotcomexp"):
             self.assertIn(f'href="{link}"', section)
 
