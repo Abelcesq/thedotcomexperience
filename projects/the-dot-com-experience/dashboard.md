@@ -4,7 +4,7 @@
 > rhythm in `command-center.md`. A future portfolio-level manager reads this for a 30-second
 > roll-up.
 
-**Last updated:** 2026-11-13 · **Updated by:** Claude (PM) · **Phase:** 2 (front door LIVE; building audience → Skool)
+**Last updated:** 2026-12-09 · **Updated by:** Claude (PM) · **Phase:** 2 (front door LIVE; building audience → Skool)
 
 ## Status at a glance
 | Pillar | State | Note |
@@ -19,7 +19,8 @@
 | Email capture | 🟢 **LIVE** | Form → Heroku → **MailerLite** (owned list, free ≤1,000). Verified end-to-end (test subscriber landed). |
 | Audience / list | 🟡 | IG + X presence underway; capture now owned in MailerLite. Next: drive traffic + a welcome automation. |
 | Member platform | 🟢 **LIVE** | members.thedotx.com (Django, Heroku `thedotx-members`): accounts, $100/mo Stripe billing on the 1st, Member IDs, four tiers, org report, directory, connections, messages, profile photos. |
-| Compensation plan | 🔴 | Designed (Charter docs) but **not built and not payable** until an FTC/direct-selling attorney and CA employment counsel review it. |
+| Entity | 🟡 | **Decided: for-profit C-corporation, not a nonprofit** (CEO, 2026-12-09). Today a DBA of WC Services LLC; convert once revenue starts, with a CPA setting the date. |
+| Compensation plan | 🔴 | Designed (Charter docs) but **not built and not payable** until an FTC/direct-selling attorney and CA employment counsel review it. As a for-profit, unpaid volunteer roles carry FLSA risk (DOL: no volunteering for for-profit employers). |
 | Offer / events | 🔴 | First in-person event not yet defined — the moat, Phase 3+. |
 
 ## Current focus
@@ -35,6 +36,13 @@ bridge (standard CTA + launch posts), and scope the first local event.
 5. Faith framing: explicit / friendly / universal.
 
 ## Recent activity
+- 2026-12-09 — **Entity decided: C-corporation, not a nonprofit.** DOTX stays a DBA of WC
+  Services LLC until revenue starts, then converts. The attorney brief and the Ambassador
+  framework docs now say so and flag the for-profit volunteer question. **Curriculum of
+  record:** the 52-Week Reflection Curriculum (Claude doc), now with a 90-minute session run
+  sheet, Host guide (incl. crisis steps) and progress measures. **Code of Conduct:** members
+  agree to be in service to the meeting (room setup, leaving it clean and organized, making
+  sure every member has what the session needs), on the About page and Terms section 5.
 - 2026-11-13 — **Spam + security**: the public sign-up form now requires an emailed 6-digit
   code (bots were triggering welcome emails to strangers), with Google reCAPTCHA v3, a bot
   trap and rate limits; member signup gets the same plus optional Google Authenticator
