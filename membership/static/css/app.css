@@ -36,7 +36,8 @@ header.nav{position:sticky;top:0;z-index:20;backdrop-filter:blur(10px);backgroun
 header .brand{font-size:min(1.725rem,calc((100vw - 190px)/6.6));font-weight:700}
 .brand-stack{display:inline-flex;flex-direction:column;gap:.3rem;line-height:1.15}
 .brand-stack .b1{font-size:1.15rem;font-weight:700}
-.brand-stack .b2{font-size:.8rem;letter-spacing:.16em;opacity:.82}
+.brand-stack .b2{font-size:.8rem;letter-spacing:.16em;opacity:.82;white-space:normal;line-height:1.5}
+.brand-stack .nb{white-space:nowrap}
 nav.links{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
 nav.links a{color:var(--muted);text-decoration:none;font-size:.82rem;letter-spacing:.08em;text-transform:uppercase;font-weight:600}
 nav.links a:hover{color:var(--fg)}

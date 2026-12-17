@@ -175,7 +175,7 @@ class FooterTests(TestCase):
         page = self.client.get(reverse("account_login"))
         # top banner: the short name only; bottom banner: the short name with the full name under it
         self.assertContains(page, '<a class="brand" href="https://www.thedotx.com/">THE DOTX</a>', count=1)
-        self.assertContains(page, '<span class="b1">THE DOTX</span> <span class="b2">The Dot Com Experience</span></a>', count=1)
+        self.assertContains(page, '<span class="b1">THE DOTX</span> <span class="b2">The Dot Com Experience — <span class="nb">Experience the Experience</span></span></a>', count=1)
         self.assertNotContains(page, 'class="bdot"')
         self.assertNotContains(page, ">Founder<")
         self.assertNotContains(page, "abelcalderon.com")
