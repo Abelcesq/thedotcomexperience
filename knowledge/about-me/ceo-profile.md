@@ -39,7 +39,10 @@
 - Budget for tooling/hosting/contractors: _unknown._
 - Existing assets: an X account (@THEDOTCOMEXP), a content/copy archive (the posts in
   `knowledge/brand/`), and at least one explainer video.
-- Legal/brand: any existing trademarks, entities, or domains? _unknown._
+- Legal/brand: the movement operates as **THE DOTX (The Dot Com Experience)**, trade names of
+  **WC Services LLC**, a California limited liability company. The CEO confirmed on 2026-12-17
+  that THE DOTX is filed as a fictitious business name. Domains: thedotx.com and
+  thedotcomexperience.com. Trademark registration: _unknown._
 
 ## Values that should guide every decision
 Integrity (keeping promises to oneself), stewardship, excellence, contribution/love,

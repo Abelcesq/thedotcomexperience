@@ -314,7 +314,8 @@ For each: why it kills, what makes it a live risk today, and the inversion. Item
   - a leader who pays to operate under the name with a prescribed system may make this a
     franchise, with its disclosure rules;
   - subscription, arbitration and forfeiture terms are untested;
-  - the brand runs as a trade name of WC Services LLC, so a claim against one reaches the other;
+  - the brand runs as a trade name of WC Services LLC, so a claim against one reaches the other
+    (THE DOTX is filed as a fictitious business name, per the CEO, 2026-12-17);
   - whether "The Dot Com Experience" and "The DotX" can be protected as trademarks is unknown.
 - **Invert:** the CEO is the lawyer; this is his circle. Separate entity, trademark clearance,
   and employment and franchise counsel on the Host arrangement before anyone is paid. The
