@@ -1,7 +1,7 @@
 # Brand Voice & Themes
 
 > Distilled from the founder's content archive (the social posts in the project PDF and the
-> @THEDOTCOMEXP account). Use this so everything we produce *sounds like the movement*.
+> @the_dotx account). Use this so everything we produce *sounds like the movement*.
 
 ## Signature line
 **Discover, Live, and Manifest — Experience the Experience.**

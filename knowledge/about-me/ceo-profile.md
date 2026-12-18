@@ -37,7 +37,7 @@
 
 ## Constraints & resources  **[TODO: CEO — confirm]**
 - Budget for tooling/hosting/contractors: _unknown._
-- Existing assets: an X account (@THEDOTCOMEXP), a content/copy archive (the posts in
+- Existing assets: an X account (@the_dotx), a content/copy archive (the posts in
   `knowledge/brand/`), and at least one explainer video.
 - Legal/brand: the movement operates as **THE DOTX (The Dot Com Experience)**, trade names of
   **WC Services LLC**, a California limited liability company. The CEO confirmed on 2026-12-17

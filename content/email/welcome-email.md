@@ -52,7 +52,7 @@ unsubscribe + address footer automatically.
 - **Buttons → links:**
   - Primary button "Step inside on Skool" → `https://www.skool.com/the-dot-comp-experience-1714/about`
   - Instagram → `https://www.instagram.com/the_dotx`
-  - X → `https://x.com/THEDOTCOMEXP`
+  - X → `https://x.com/the_dotx`
 
 ---
 
@@ -114,7 +114,7 @@ It's where the conversation, the people, and the gatherings come together. Pull 
 Want a daily dose of the experience? Walk with us here:
 
 - **Instagram:** https://www.instagram.com/the_dotx
-- **X:** https://x.com/THEDOTCOMEXP
+- **X:** https://x.com/the_dotx
 
 ---
 
