@@ -165,7 +165,7 @@ class FooterTests(TestCase):
                     reverse("profile"), reverse("member_directory")):
             page = self.client.get(url, follow=True)
             for link in ("https://www.skool.com/the-dot-comp-experience-1714/about",
-                         "https://www.facebook.com/thedotcomexperience",
+                         "https://www.facebook.com/thedotxexp",
                          "https://www.instagram.com/the_dotx",
                          "https://x.com/the_dotx"):
                 self.assertContains(page, f'href="{link}"', msg_prefix=url)
@@ -186,7 +186,7 @@ class FooterTests(TestCase):
         self.assertLess(page.index('id="social"'), page.index('class="closing"'))
         section = page[page.index('id="social"'):page.index('class="closing"')]
         for link in ("https://www.skool.com/the-dot-comp-experience-1714/about",
-                     "https://www.facebook.com/thedotcomexperience",
+                     "https://www.facebook.com/thedotxexp",
                      "https://www.instagram.com/the_dotx",
                      "https://x.com/the_dotx"):
             self.assertIn(f'href="{link}"', section)
