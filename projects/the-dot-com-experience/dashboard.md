@@ -21,7 +21,7 @@
 | Member platform | 🟢 **LIVE** | members.thedotx.com (Django, Heroku `thedotx-members`): accounts, $100/mo Stripe billing on the 1st, Member IDs, four tiers, org report, directory, connections, messages, profile photos. |
 | Entity | 🟡 | **Decided: for-profit C-corporation, not a nonprofit** (CEO, 2026-12-09). Today a DBA of WC Services LLC; convert once revenue starts, with a CPA setting the date. |
 | Compensation plan | 🔴 | Designed (Charter docs) but **not built and not payable** until an FTC/direct-selling attorney and CA employment counsel review it. As a for-profit, unpaid volunteer roles carry FLSA risk (DOL: no volunteering for for-profit employers). |
-| Offer / events | 🔴 | First Dot estimated 2027-02-01 (CEO). Room, day, hour and first people not decided; a written format exists in two versions and has not been run in a room. |
+| Offer / events | 🔴 | First Dot estimated 2027-02-01 (CEO). Room, day, hour and first people not decided. The run sheet is chosen (the curriculum's 90 minutes) and has not been run in a room. |
 
 ## Current focus
 **The first Dot** (CEO, 2026-12-19): one Dot of 1,000 paying members in Sacramento by
@@ -34,7 +34,8 @@ The funnel that feeds it is unchanged: Instagram + X → **thedotx.com** → **S
 *(Rewritten 2026-12-19. The June list is closed: audience, what to lead with and faith
 framing were locked on 2026-06-29.)*
 1. The first Dot's room, day of the week and hour, and who the first people are.
-2. Which of the two written run sheets is the one, and what the pre-meeting homework is.
+2. What the pre-meeting homework is, and whether the run sheet gains an accountability partner.
+   (The run sheet itself is decided: see Recent activity.)
 3. Whether to start the Twilio registration for text reminders now (carriers take days to weeks).
 4. One Dot of 1,000: do all meet at one place and time; circle size and who leads each;
    what is copied to the next city; how the site describes a Dot.
@@ -43,6 +44,9 @@ framing were locked on 2026-06-29.)*
 6. Still unanswered since June: hours a week and budget.
 
 ## Recent activity
+- 2026-12-19 — **Run sheet decided by the CEO:** every Dot uses the 90-minute run sheet in the
+  52-Week Curriculum, which opens with each member reporting on last week's commitment. The
+  80-minute format in the Phase 0 Kit is superseded.
 - 2026-12-19 — **Board summary.** Every Markdown file and both of the CEO's program documents
   were read in full and condensed into `mentor-board/board-summary.md`, with a voice card for
   each mentor (`mentors.md`). Sunday sessions now start from the summary and read only what
