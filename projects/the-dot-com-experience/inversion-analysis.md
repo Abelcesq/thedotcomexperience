@@ -118,7 +118,7 @@ Six of his tools do the work here:
 | Paying members | None yet (CEO, 2026-12-10). |
 | Dot sessions held | None recorded in this project. The site says one Dot is "forming" in Sacramento. |
 | Built and live | Home site, member site, $100/month billing, Member IDs, four tiers with uplines, an organization report, directory, messaging, profile photos, text reminders, a community page. |
-| Written session format or Host playbook | None in the project. |
+| Written session format or Host playbook | **Correction, 2026-12-19:** versions 1–3 said "none". A weekly format, an eight-week cycle of reflections and Host rules are written in the CEO's Phase 0 Kit, with a 52-week curriculum beside it; both are Claude docs outside this repository. Neither has yet been run in a room. |
 | Pay plan for leaders | Designed, multi-level, not reviewed by counsel, not built. |
 | Monthly cancellation rate | Unknown; nobody has joined yet. |
 | The CEO's weekly hours and budget | Still unanswered since June (`clarity.md` §7). |
@@ -253,7 +253,8 @@ For each: why it kills, what makes it a live risk today, and the inversion. Item
   And untrained Hosts improvising produce amateur therapy, sales pitches, small cults or
   dull book clubs, under your name. One recording of one bad meeting travels further than a
   thousand good ones.
-- **Live today:** no written session format; the roadmap's "make the method concrete" gate is unmet.
+- **Live today:** a weekly format is written in the Phase 0 Kit (correction, 2026-12-19: earlier
+  versions said there was none), but no one else has hosted from it and it has not been run in a room.
 - **Invert:** write the Dot as a score any trained member can follow: what happens in each
   part of the 90 minutes and how the weeks build. Have someone else host from the page.
   Collect a one-line rating from every member after every session.

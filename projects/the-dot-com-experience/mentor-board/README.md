@@ -19,12 +19,17 @@ Set up on 2026-12-19 at the CEO's request. The procedure is the `mentor-board` s
 
 ## How a Sunday works
 
-1. **By 6:00am Pacific** a scheduled task opens a new session, runs the `mentor-board` skill
-   and writes the brief. (It starts at 5:35am so the brief is waiting at 6:00.)
-2. **The CEO gets a notification**, opens the session and reads the brief — about five minutes.
-3. **He answers the check-in** in that same session: last week's numbers, which commitments he
-   kept, which of the proposed commitments he accepts, any new declaration.
+1. **By 6:00am Pacific** a scheduled task wakes the standing session named **"THE DOTX Mentor
+   Board"**, which runs the `mentor-board` skill and writes the brief. (It starts at 5:35am so
+   the brief is waiting at 6:00.)
+2. **The CEO opens that session** in the Claude app and reads the brief — about five minutes.
+3. **He answers the check-in** in that same conversation: last week's numbers, which
+   commitments he kept, which of the proposed commitments he accepts, any new declaration.
 4. **The session records his answers** in these files, so the next Sunday starts from fact.
+
+It is one standing conversation, every week, because only a session that has this repository
+attached can read last week's record and save this week's. (A brand-new session started by
+the schedule does not get the repository — tested 2026-12-19.)
 
 A mentor session can also be run on any day by asking for one.
 

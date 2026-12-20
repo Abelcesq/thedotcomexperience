@@ -6,4 +6,5 @@ check-in once he gives them.
 
 No sessions held yet. The first is Sunday 2026-12-20.
 
-Start-up test 2026-12-20T05:32:50Z: the boardroom session has the repository = yes; skill file present = yes; skill listed = yes; saved to main = yes.
+Start-up test passed 2026-12-19 (Pacific): the standing session has the repository, lists the
+`mentor-board` skill, and saved to `main`.

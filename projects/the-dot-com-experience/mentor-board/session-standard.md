@@ -1,7 +1,8 @@
 # The Dot session standard — the threshold of excellence
 
 > **Draft by the PM, 2026-12-19**, assembled from what is already on file: the CEO's list of
-> member communications, the Code of Conduct, and the first gate in the inversion analysis.
+> member communications, the weekly format in the Phase 0 Kit, the Code of Conduct, and the
+> first gate in the inversion analysis.
 > The CEO sets the final standard; change any line. The mentor board scores every Dot session
 > against this list, and the pilot exists to find out which lines are right.
 
@@ -22,7 +23,7 @@ member who was not the Host could check it.
 ## In the room
 
 6. The session started and ended on time.
-7. The written session format was followed.
+7. The written format was followed: the seven parts of the weekly format in the Phase 0 Kit, Creed included.
 8. Every person was heard.
 9. Every person left with **one specific declaration** for the week.
 10. Every person had an **accountability partner**.
@@ -50,6 +51,7 @@ It does not ask for all of them at once.
 
 ## Not yet decided
 
-- The written session format itself (line 7) does not exist yet. It is the first thing the pilot must produce.
+- The format is written (Phase 0 Kit, about 80 minutes) but has never been run in a room. Session one is its first test.
+- What the pre-meeting homework is (line 2). The Kit has a weekly practice question and commitment prompt, but nothing to do beforehand.
 - The day and hour of the weekly session.
 - How large a Dot can grow before line 8 ("every person was heard") stops being true. Start at 8 to 12.
