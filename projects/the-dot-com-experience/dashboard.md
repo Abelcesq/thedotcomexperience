@@ -43,6 +43,11 @@ framing were locked on 2026-06-29.)*
 6. Still unanswered since June: hours a week and budget.
 
 ## Recent activity
+- 2026-12-20 — **Code of Conduct made consistent everywhere (CEO: the website is the most
+  current version).** The ten published items are now the wording in the Phase 0 Kit, the
+  52-Week Curriculum's Host guide, the Charter Agreements draft (renamed from "Code of
+  Ethics"; leader-only duties kept as L1 to L6) and the Questions for the Attorney. The member
+  site's message page now links to the published Code. Skool shows no Code text.
 - 2026-12-19 — **Reflections decided by the CEO:** every Dot follows the 52-week curriculum's
   order. The Phase 0 Kit's eight-week cycle was retired and replaced with the curriculum's
   schedule. Still open: the Kit's checklist decides "at week 8", the curriculum reviews at

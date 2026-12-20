@@ -254,3 +254,12 @@ lines into the sections above at the next one.
   Code of Conduct matched to the published one. Already folded into section 5.
 - 2026-12-19 — The CEO chose the 52-week order of reflections; the Kit's eight-week cycle was
   replaced with the curriculum's schedule. Already folded into sections 5 and 6.
+- 2026-12-20 — At the CEO's instruction ("the website is the most current version") the Code
+  of Conduct was checked everywhere it appears and matched to the ten published items. Changed:
+  the curriculum's Host guide (ends a session for "selling, recruiting, promoting anything"),
+  the Charter Agreements draft (renamed from "Code of Ethics"; its own 12-item list replaced by
+  the ten published items word for word, plus six Charter-holder duties L1 to L6), the
+  Questions for the Attorney ("Code-of-Conduct"), and the member site's message page. No copy
+  of the Code exists on Skool, in the Advisory Board charter, the Build Spec or the Ambassador
+  framework. Rule from now on: the Terms page is the one source; every other place links to it
+  or copies it word for word.

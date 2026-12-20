@@ -26,7 +26,7 @@
   <textarea id="body" name="body" maxlength="{{ max_length }}" placeholder="Write a message…" required></textarea>
   <div class="submit">
     <button class="btn" type="submit">Send</button>
-    <span class="help">Private between the two of you. The Code of Conduct applies here: no selling, recruiting, or romantic pursuit. <a href="{% url 'member_profile' target.member_id %}">Block or report</a>.</span>
+    <span class="help">Private between the two of you. The <a href="https://www.thedotx.com/terms#conduct">Code of Conduct</a> applies here: no selling, recruiting, or promoting anything, and no romantic or sexual pursuit. <a href="{% url 'member_profile' target.member_id %}">Block or report</a>.</span>
   </div>
 </form>
 {% else %}
