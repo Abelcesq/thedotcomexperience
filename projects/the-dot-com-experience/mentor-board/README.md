@@ -43,9 +43,10 @@ does not burn through tokens every time reviewing old session logs").
 
 - **Each Sunday the session reads** `board-summary.md`, the five working files, `mentors.md`,
   last week's session record, and only the lines that changed anywhere else since the
-  summary was last updated. Measured on 2026-12-19: about 43,000 characters, against about
-  117,000 under the first version of the skill and about 301,000 for every Markdown file in
-  the repository.
+  summary was last updated. Measured on 2026-12-19: about 51,000 characters with `CLAUDE.md`
+  (which the weekly wake-up message still asks the session to read), against about 117,000
+  under the first version of the skill and about 301,000 for every Markdown file in the
+  repository. Not yet tested in a live Sunday session; the first is 2026-12-20.
 - **Each Sunday the session ends** by bringing `board-summary.md` up to date, so the next
   one starts from it.
 - **A full review** of every file happens at every thirteenth session (about once a
