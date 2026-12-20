@@ -31,7 +31,7 @@ as an invocable Claude Code skill under [`.claude/skills/`](../.claude/skills/).
 ## Skill: `mentor-board`
 - **Implementation:** [`.claude/skills/mentor-board/SKILL.md`](../.claude/skills/mentor-board/SKILL.md)
 - **What it does:** Runs the weekly mentor session. The nine advisers review the CEO's week
-  against his declared goal (1,000 members in Sacramento by 2027-12-31), check last week's
+  against his declared goal (one Dot of 1,000 members in Sacramento by 2027-12-31), check last week's
   commitments, review each system's progress toward being run by members, score the latest Dot
   session against the threshold of excellence, coach and challenge him in their own voices,
   and propose at most three commitments for the week ahead.

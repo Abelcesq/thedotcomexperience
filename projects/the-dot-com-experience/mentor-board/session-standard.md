@@ -54,4 +54,4 @@ It does not ask for all of them at once.
 - The format is written (Phase 0 Kit, about 80 minutes) but has never been run in a room. Session one is its first test.
 - What the pre-meeting homework is (line 2). The Kit has a weekly practice question and commitment prompt, but nothing to do beforehand.
 - The day and hour of the weekly session.
-- How large a Dot can grow before line 8 ("every person was heard") stops being true. Start at 8 to 12.
+- How line 8 ("every person was heard") is kept as the one Dot grows toward 1,000 (CEO's goal, 2026-12-19). The written format gives each person a turn, which works for about a dozen; beyond that it needs small circles inside the Dot, each with its own leader. Until the CEO decides otherwise, the board scores lines 8 to 11 circle by circle.

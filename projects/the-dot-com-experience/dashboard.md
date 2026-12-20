@@ -35,6 +35,9 @@ bridge (standard CTA + launch posts), and scope the first local event.
 5. Faith framing: explicit / friendly / universal.
 
 ## Recent activity
+- 2026-12-19 — **Goal clarified by the CEO: one Dot of 1,000**, not many small Dots. Recorded in
+  `mentor-board/north-star.md` with what it changes (format, circle leaders, the room, site
+  wording) and four questions still open for him.
 - 2026-12-19 — **Mentor board set up.** The CEO declared the goal: the first Dot reaches
   1,000 members in Sacramento by 2027-12-31, starting with a pilot of 1 to 10 members. New
   `mentor-board` skill and a weekly session every Sunday at 6am Pacific; goal, session

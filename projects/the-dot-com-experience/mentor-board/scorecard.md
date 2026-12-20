@@ -8,7 +8,7 @@
 
 | | |
 | --- | --- |
-| Goal | 1,000 paying members in Sacramento by 2027-12-31 |
+| Goal | One Dot of 1,000 paying members in Sacramento by 2027-12-31 |
 | Paying members today | **0** (CEO, 2026-12-10: "there are no members yet") |
 | Dot sessions held to date | **0** |
 | First Dot | estimated 2027-02-01 |

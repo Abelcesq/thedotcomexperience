@@ -29,41 +29,60 @@ First Dot: estimated start **2027-02-01** (CEO, 2026-12-15). Place and first peo
 
 ---
 
-## Working definitions (PM's reading — for the CEO to confirm or correct)
+## What the goal means
 
-| Term | Working reading | Why it needs confirming |
+| Term | Meaning | Source |
 | --- | --- | --- |
-| "The first Dot reaching 1,000 members" | **1,000 paying members in Sacramento**, meeting in many small Dots | A Dot is a small weekly circle. One room of 1,000 would be a different product: a different format, venue and Host model. |
-| Member | Someone paying the $100 monthly membership and in good standing | Free guests and people on a list are not counted. |
-| Reached | 1,000 active on 2027-12-31, not 1,000 who ever joined | Cancellations count against the number. |
+| "The first Dot reaching 1,000 members" | **One single Dot with 1,000 members.** Not 1,000 members spread across many small Dots. | **Decided by the CEO, 2026-12-19:** "One Dot of 1000" |
+| Member | Someone paying the $100 monthly membership and in good standing. Free guests and people on a list are not counted. | PM's working reading — to confirm |
+| Reached | 1,000 active on 2027-12-31, not 1,000 who ever joined. Cancellations count against the number. | PM's working reading — to confirm |
 
-## The arithmetic (facts, not opinion)
+## What one Dot of 1,000 changes (facts)
 
-- From the first Dot (2027-02-01) to 2027-12-31 is **47 weeks**.
-- From 10 members to 1,000 is a hundredfold. That is doubling **about every seven weeks** for
-  the whole period, or about **21 more members every week** on average, after replacing
-  everyone who cancels.
-- At 12 people per Dot that is about **84 Dots and 84 Hosts** in Sacramento; at 30 per Dot,
-  about 34. The supply of trained Hosts is the limit, not marketing.
-- If 5% cancel each month, a base of 1,000 loses 50 a month that must be replaced before it grows.
-- The inversion analysis placed about 150 members at "one city proven" and about 834 at "a
-  second city". This goal asks for more than both inside the first eleven months.
+- **Time.** From the first session (2027-02-01) to 2027-12-31 is 47 weeks. From 10 members to
+  1,000 is doubling about every seven weeks, or about 21 more members every week on average,
+  after replacing everyone who cancels. At 5% cancelling a month, a Dot of 1,000 replaces 50 a month.
+- **The format.** The Phase 0 Kit gives each person 60 to 90 seconds in the arrival round. For
+  1,000 people that is 17 to 25 hours. The written format works for about a dozen people in
+  one circle; in a Dot of 1,000 it can only run as **many small circles inside the one Dot**
+  — about 84 to 125 circles of 8 to 12.
+- **Leaders.** Each circle needs someone to lead it. One Dot instead of many does not remove
+  the need for about 84 to 125 trained leaders; it moves them inside the same room.
+- **The room.** A venue that seats 1,000 at tables, every week, in Sacramento. Cost and
+  availability: not yet known.
+- **Money.** 1,000 members at $100 is $100,000 a month.
+- **The member site.** A Dot's seat limit defaults to 12 and can be raised. The tier design
+  (30 members per Ambassador) assumes small groups and would need the CEO's decision.
+- **What the public is told.** The home page, the share text, the Ask AI question and
+  `llms.txt` describe Dots as "small weekly in-person circles". That wording and a Dot of
+  1,000 need to be brought into line, in the CEO's words.
 
-**PM's plain assessment:** this is at the outer edge of what is possible, and it is only
-possible if a Dot can be handed to a member-Host from a written format by early summer. It
-cannot be reached by one person running rooms. That is the same thing the CEO named as the
-purpose — so the goal and the purpose point the same way.
+**PM's plain assessment.** The date was already at the outer edge; one Dot of 1,000 adds the
+room as a second hard limit and does not remove the first, which is trained leaders. It also
+has real strengths: one culture, one standard, and the CEO able to see every session. The
+risk is the opposite of the stated purpose: a large room led from the front depends on the
+founder. It serves "run by its members and able to duplicate" only if the small circle inside
+the Dot is what members learn to lead, from the written format, early.
+
+## Still open (the board asks on Sunday; the CEO decides)
+
+1. Do all members of the Dot meet in one place at one time each week?
+2. How many people sit in a circle inside the Dot, and who leads each circle?
+3. When THE DOTX duplicates, what is copied to the next city: the circle, or a Dot of 1,000?
+4. How should the site describe a Dot now?
 
 ## The ladder (PM's proposal — the CEO sets the final checkpoints)
 
-| By | Checkpoint | Members | Dots | What it proves |
+All inside the one Dot.
+
+| By | Checkpoint | Members | Circles in the Dot | What it proves |
 | --- | --- | --- | --- | --- |
-| 2027-02-01 | First Dot meets | 1–10 | 1 | The pilot has begun |
-| 2027-04-30 | Twelve straight weeks held; format written; two-thirds still attending | 8–12 | 1 | The room works (Gate 1) |
-| 2027-06-30 | Two more Dots led by someone other than the CEO, each filled within 30 days | 30–40 | 3 | It can be taught (Gate 2) |
-| 2027-08-31 | Ten Dots; cost to gain a member and monthly cancellations known | about 150 | 10 | The economics (Gate 3) |
-| 2027-10-31 | Hosts are training Hosts | about 400 | 25–35 | It duplicates without the CEO |
-| 2027-12-31 | **The goal** | **1,000** | 35–85 | |
+| 2027-02-01 | First session | 1–10 | 1 | The pilot has begun |
+| 2027-04-30 | Twelve straight weeks held; two-thirds still attending | 8–12 | 1 | The format works in a circle |
+| 2027-06-30 | Two circles led by members, not the CEO | 30–40 | 3–4 | A member can lead from the page |
+| 2027-08-31 | Leaders are training leaders; cost to gain a member and monthly cancellations known | about 150 | 12–18 | The economics, and a room for 150 |
+| 2027-10-31 | A session runs to standard with the CEO absent | about 400 | 35–50 | It does not depend on the founder |
+| 2027-12-31 | **The goal** | **1,000** | 84–125 | |
 
 If a checkpoint is missed, the board says so that Sunday and names what must change. It does
 not quietly move the date; only the CEO moves a date, and it is recorded here when he does.
@@ -75,6 +94,7 @@ A declaration is a statement the CEO has made in his own words and asked to be h
 | # | Date | Declaration |
 | --- | --- | --- |
 | 1 | 2026-12-19 | The first Dot reaches 1,000 members in Sacramento by 12/31/2027. |
+| 2 | 2026-12-19 | The 1,000 is one Dot: "One Dot of 1000." |
 
 *More are his to add. The board asks for them at the first session and records them here exactly as given.*
 

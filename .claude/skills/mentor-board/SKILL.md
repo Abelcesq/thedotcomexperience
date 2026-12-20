@@ -1,6 +1,6 @@
 ---
 name: mentor-board
-description: Run the weekly mentor session of the Virtual Board of Directors. The nine advisers act as the CEO's mentors — they review the week against his declared goal (Dots throughout the world; 1,000 members in Sacramento by 2027-12-31), challenge and coach him in their own voices, hold every Dot session to the threshold of excellence, check his commitments and declarations, and track whether each system can be run by members and duplicated. Use every Sunday (scheduled 6am Pacific), or whenever the CEO asks for a mentor session, a weekly review, a check-in on his goal, or "am I on track?".
+description: Run the weekly mentor session of the Virtual Board of Directors. The nine advisers act as the CEO's mentors — they review the week against his declared goal (Dots throughout the world; the first Dot reaching 1,000 members in Sacramento by 2027-12-31), challenge and coach him in their own voices, hold every Dot session to the threshold of excellence, check his commitments and declarations, and track whether each system can be run by members and duplicated. Use every Sunday (scheduled 6am Pacific), or whenever the CEO asks for a mentor session, a weekly review, a check-in on his goal, or "am I on track?".
 ---
 
 # Mentor Board — the weekly session
