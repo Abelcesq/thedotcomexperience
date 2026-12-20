@@ -4,14 +4,14 @@
 > rhythm in `command-center.md`. A future portfolio-level manager reads this for a 30-second
 > roll-up.
 
-**Last updated:** 2026-12-09 · **Updated by:** Claude (PM) · **Phase:** 2 (front door LIVE; building audience → Skool)
+**Last updated:** 2026-12-19 · **Updated by:** Claude (PM) · **Phase:** 2 (front door LIVE; building audience → Skool)
 
 ## Status at a glance
 | Pillar | State | Note |
 | --- | --- | --- |
 | Governance (`CLAUDE.md`) | 🟢 | Chain of command live: CEO decides, board advises, PM executes. |
 | Knowledge | 🟢 | Structure + brand + 9 board profiles + canonical `foundation.md`. CEO profile has minor `[TODO]` gaps. |
-| Skills | 🟢 | `board-of-directors` + `continuously-improve` built and documented. |
+| Skills | 🟢 | `board-of-directors`, `continuously-improve` and `mentor-board` (weekly, Sundays 6am Pacific) built and documented. |
 | Project docs | 🟢 | PROJECT / clarity / roadmap / command-center complete. |
 | Discoverability | 🟢 | `llms.txt`, `robots.txt`, `sitemap.xml` + OG/JSON-LD shipped on the live site. |
 | Front door | 🟢 **LIVE** | Deployed on Heroku (app `thadotx`, Basic dyno) with HTTPS. Live on **www.thedotx.com** AND **www.thedotcomexperience.com** (both apexes forward to www). CTA → Skool. |
@@ -36,6 +36,33 @@ bridge (standard CTA + launch posts), and scope the first local event.
 5. Faith framing: explicit / friendly / universal.
 
 ## Recent activity
+- 2026-12-19 — **Mentor board set up.** The CEO declared the goal: the first Dot reaches
+  1,000 members in Sacramento by 2027-12-31, starting with a pilot of 1 to 10 members. New
+  `mentor-board` skill and a weekly session every Sunday at 6am Pacific; goal, session
+  standard (17 lines, draft), systems register (0 of 14 member-run) and scorecard are in
+  `mentor-board/`. Paying members: 0. Dot sessions held: 0.
+- 2026-11-13 — **Spam + security**: the public sign-up form now requires an emailed 6-digit
+  code (bots were triggering welcome emails to strangers), with Google reCAPTCHA v3, a bot
+  trap and rate limits; member signup gets the same plus optional Google Authenticator
+  two-step verification. **Text reminders** for Dots built (Twilio), off until the account
+  and carrier registration are done. Config vars pending: see `membership/SECURITY_SETUP.md`
+  and `membership/SMS_SETUP.md`.
+- 2026-12-15 — **First Dot: estimated start 2027-02-01** (CEO). Activity narrative drafted for
+  a California exemption application (FTB Form 3500, Part II, item 7); which entity is filing
+  is not yet recorded here.
+- 2026-12-14 — **Inversion analysis, version 3**: the full second analysis merged. Adds its
+  $6 billion ceiling estimate for fees, non-cash Host rewards, a complete in-session selling
+  ban and legal structure before a third city. Seven decisions waiting on the CEO; the date
+  of the first Dot unblocks the rest.
+- 2026-12-13 — **Inversion analysis, version 2**: merged with a second analysis the CEO
+  supplied. Now twelve failure modes; adds retention arithmetic, the moat question (what the
+  $100 buys that a room cannot arrange itself), Host burnout, and employment/franchise flags.
+  Six decisions waiting on the CEO.
+- 2026-12-12 — **Inversion analysis** (Munger): ten ways the movement would fail and the
+  inverted plan, in `inversion-analysis.md`. Headline: no paying members and no Dot session on
+  record while the platform kept growing; the next gate is one Dot run for twelve weeks.
+  Five decisions are waiting on the CEO (feature freeze, first Dot date, pay plan, where to
+  sell, the one 12-month measure).
 - 2026-12-09 — **Entity decided: C-corporation, not a nonprofit.** DOTX stays a DBA of WC
   Services LLC until revenue starts, then converts. The attorney brief and the Ambassador
   framework docs now say so and flag the for-profit volunteer question. **Curriculum of
@@ -43,12 +70,6 @@ bridge (standard CTA + launch posts), and scope the first local event.
   sheet, Host guide (incl. crisis steps) and progress measures. **Code of Conduct:** members
   agree to be in service to the meeting (room setup, leaving it clean and organized, making
   sure every member has what the session needs), on the About page and Terms section 5.
-- 2026-11-13 — **Spam + security**: the public sign-up form now requires an emailed 6-digit
-  code (bots were triggering welcome emails to strangers), with Google reCAPTCHA v3, a bot
-  trap and rate limits; member signup gets the same plus optional Google Authenticator
-  two-step verification. **Text reminders** for Dots built (Twilio), off until the account
-  and carrier registration are done. Config vars pending: see `membership/SECURITY_SETUP.md`
-  and `membership/SMS_SETUP.md`.
 - 2026-11-19 — **Security review** (prompted by the NGINX2Root disclosures; nginx is not used
   here). Fixed: Express dependency advisories on the home site; signup limits could be dodged
   with a faked address header; member site moved from Django 5.1 (out of support) to 5.2 LTS;

@@ -24,7 +24,7 @@ buy — without compromising the stewardship ethic that justifies the whole thin
 **Assets that exist:**
 - A clear founder vision and value system (this is real and it's the strongest asset).
 - A content/copy archive — the social posts establishing voice and themes.
-- An X account (@THEDOTCOMEXP) and at least one explainer video.
+- An X account (@the_dotx) and at least one explainer video.
 - As of now, **this container** (structure, board, skills, docs).
 
 **What does NOT yet exist (be honest):**

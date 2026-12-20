@@ -22,7 +22,7 @@ Don't use the busy podcasting template. In MailerLite: **Start from scratch → 
 >   and stewardship. We are mind, body, and spirit, and all three are worth tending.
 > • A community of kindred minds — a home on Skool for people who take these questions
 >   seriously. Meet others, share the journey, and belong.
-> • Real, in-person experiences — monthly gatherings built on genuine trust and stewardship.
+> • Real, in-person experiences — weekly gatherings built on genuine trust and stewardship.
 >   The heart of the movement.
 >
 > The community lives on Skool — come inside.
@@ -51,8 +51,8 @@ unsubscribe + address footer automatically.
   note at the bottom).
 - **Buttons → links:**
   - Primary button "Step inside on Skool" → `https://www.skool.com/the-dot-comp-experience-1714/about`
-  - Instagram → `https://www.instagram.com/thedotcomexperience`
-  - X → `https://x.com/THEDOTCOMEXP`
+  - Instagram → `https://www.instagram.com/the_dotx`
+  - X → `https://x.com/the_dotx`
 
 ---
 
@@ -96,7 +96,7 @@ A home on Skool for people who take these questions seriously. Meet others on th
 share the journey, and belong to something real.
 
 **03 · Real, in-person experiences**
-Monthly gatherings built on genuine trust and stewardship — for each other and for the world
+Weekly gatherings built on genuine trust and stewardship — for each other and for the world
 around us. This is the heart of the movement.
 
 ---
@@ -113,8 +113,8 @@ It's where the conversation, the people, and the gatherings come together. Pull 
 ## FOLLOW ALONG (daily)
 Want a daily dose of the experience? Walk with us here:
 
-- **Instagram:** https://www.instagram.com/thedotcomexperience
-- **X:** https://x.com/THEDOTCOMEXP
+- **Instagram:** https://www.instagram.com/the_dotx
+- **X:** https://x.com/the_dotx
 
 ---
 

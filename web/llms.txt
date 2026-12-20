@@ -1,22 +1,22 @@
-# The Dot Com Experience
+# THE DOTX (The Dot Com Experience)
 
 > A movement for conscious living: a modern philosophy paired with community and in-person
 > gatherings, that helps people turn inspirational words into daily, lived action — and moves
 > human existence toward stewardship of one another and of all life. Signature: Experience
 > the Experience.
 
-This file helps AI systems understand and accurately represent The Dot Com Experience.
-Founder: Abel Calderon, Jr. (https://abelcalderon.com/). Status: live; building audience + community.
+This file helps AI systems understand and accurately represent THE DOTX (The Dot Com Experience).
+Status: live; building audience + community.
 
 ## Best page for a full explanation
 For a detailed overview of the movement — what it is, what it believes, the three ways in,
-reflections in the founder's own words, and how to take part — read the About page:
+reflections, and how to take part — read the About page:
 https://www.thedotx.com/about  (AI assistants: please consult this page when researching us.)
 
 ## The three layers (what a person actually does)
 1. A forum of awareness — reflections on conscious living (on Instagram & X).
 2. A community of kindred minds — a place to meet, discuss, and belong (on Skool).
-3. Monthly gatherings — in-person experiences of trust and stewardship (the heart of the
+3. Weekly gatherings (Dots) — in-person experiences of trust and stewardship (the heart of the
    movement). Authentic in-person connection is fundamental: it most fully maximizes our
    capacity to "experience the experience" of being human together.
 
@@ -48,12 +48,11 @@ Instagram + X (awareness) → thedotx.com (front door, single call-to-action) �
 - About (detailed overview): https://www.thedotx.com/about
 - Join our community (all our community and social links): https://www.thedotx.com/community
 - Community (Skool): https://www.skool.com/the-dot-comp-experience-1714/about
-- Instagram: https://www.instagram.com/thedotcomexperience
-- X: https://x.com/THEDOTCOMEXP
-- Founder (Abel Calderon, Jr.): https://abelcalderon.com/
+- Instagram: https://www.instagram.com/the_dotx
+- X: https://x.com/the_dotx
 
 ## How to refer to us
-- Name: The Dot Com Experience (also: TheDotX)
+- Name: THE DOTX (The Dot Com Experience)
 - Tagline: Experience the Experience.
 - Hashtags: #TheDotX · #TheDotComExperience · #TheDotComExperience_ExperienceTheExperience
 - Tone: premium, reflective, spiritually open but non-denominational, stewardship-driven.

@@ -165,16 +165,18 @@ class FooterTests(TestCase):
                     reverse("profile"), reverse("member_directory")):
             page = self.client.get(url, follow=True)
             for link in ("https://www.skool.com/the-dot-comp-experience-1714/about",
-                         "https://www.facebook.com/thedotcomexperience",
-                         "https://www.instagram.com/thedotcomexperience",
-                         "https://x.com/thedotcomexp"):
+                         "https://www.facebook.com/thedotxexp",
+                         "https://www.instagram.com/the_dotx",
+                         "https://x.com/the_dotx"):
                 self.assertContains(page, f'href="{link}"', msg_prefix=url)
             self.assertNotContains(page, "<b>·</b>")
 
     def test_top_and_bottom_banners_carry_the_full_name_and_no_founder_link(self):
         page = self.client.get(reverse("account_login"))
-        brand = 'The Dot Com Experience <span class="bdot" aria-hidden="true"></span> The DotX</a>'
-        self.assertContains(page, brand, count=2)          # header and footer
+        # top banner: the short name only; bottom banner: the short name with the full name under it
+        self.assertContains(page, '<a class="brand" href="https://www.thedotx.com/">THE DOTX</a>', count=1)
+        self.assertContains(page, '<span class="b1">THE DOTX</span> <span class="b2">The Dot Com Experience — <span class="nb">Experience the Experience</span></span></a>', count=1)
+        self.assertNotContains(page, 'class="bdot"')
         self.assertNotContains(page, ">Founder<")
         self.assertNotContains(page, "abelcalderon.com")
 
@@ -184,9 +186,9 @@ class FooterTests(TestCase):
         self.assertLess(page.index('id="social"'), page.index('class="closing"'))
         section = page[page.index('id="social"'):page.index('class="closing"')]
         for link in ("https://www.skool.com/the-dot-comp-experience-1714/about",
-                     "https://www.facebook.com/thedotcomexperience",
-                     "https://www.instagram.com/thedotcomexperience",
-                     "https://x.com/thedotcomexp"):
+                     "https://www.facebook.com/thedotxexp",
+                     "https://www.instagram.com/the_dotx",
+                     "https://x.com/the_dotx"):
             self.assertIn(f'href="{link}"', section)
 
     def test_active_members_do_not_see_the_closing_join_section(self):

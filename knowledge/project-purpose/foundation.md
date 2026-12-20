@@ -21,7 +21,8 @@ for all of life is honored.
 ## What it is — the three layers (what a person actually does)
 1. **The Forum of Awareness** — content/ideas (Instagram & X) that wake people to conscious living.
 2. **The Community** — a place where kindred minds meet, discuss, and belong. **Home: Skool.**
-3. **Monthly Experiences (in person)** — recurring gatherings of real trust and stewardship.
+3. **Weekly Experiences (in person)** — the Dots: recurring gatherings of real trust and stewardship.
+   (Weekly, not monthly: set by the CEO, confirmed 2026-12-17.)
    *This is the heart of the movement and its strongest differentiator (the moat).*
 
 ## The human being — mind, body & spirit (anthropology)
@@ -51,7 +52,7 @@ journey is not linear.
 5. **Closing activation** — always end with *Experience the Experience.*
 
 ## Platform roles & the funnel
-- **Skool = the home** (community feed, future courses/curriculum, calendar for monthly events).
+- **Skool = the home** (community feed, future courses/curriculum, calendar for weekly events).
 - **Instagram & X = feeders** — their one job is to drive the right people to Skool.
 - **thedotx.com = the front door** — one owned page that explains the movement and sends people
   to Skool. (Built — see `web/`.)
