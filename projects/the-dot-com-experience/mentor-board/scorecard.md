@@ -19,7 +19,7 @@
 | --- | --- | --- |
 | Room, day and hour chosen | No | 2026-12-19 |
 | First people named and invited | No | 2026-12-19 |
-| Session format written | Yes, twice (Phase 0 Kit and the 52-Week Curriculum); the one run sheet not yet chosen; not yet run in a room | 2026-12-19 |
+| Session format written | Yes: the 90-minute run sheet in the 52-Week Curriculum, chosen by the CEO; not yet run in a room | 2026-12-19 |
 | Homework for session one written | No | 2026-12-19 |
 | Reminder and summary messages written (to send by hand) | No | 2026-12-19 |
 | Twilio account opened and carrier registration submitted | No | 2026-12-19 |

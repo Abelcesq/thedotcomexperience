@@ -80,7 +80,7 @@ week; 28 pairings in seven rounds of four, then rounds 1–6 again to fill 52 we
 the first Experience of the calendar year (Connection × Being), so every Dot is on the same
 week. Each week has a teaching, a practice question, a commitment prompt and a closing line.
 It also holds:
-- **A 90-minute run sheet:** set up together · arrive and settle, phones in the basket (5) ·
+- **A 90-minute run sheet — the one every Dot uses (CEO, 2026-12-19):** set up together · arrive and settle, phones in the basket (5) ·
   the Creed aloud (5) · report-back, about two minutes each: "My commitment was… I kept it /
   I did not. What I learned…" (25) · the teaching (10) · circle conversation (25) ·
   commitments, said aloud and written as "When [situation], I will [action]" (15) · close
@@ -97,12 +97,14 @@ It also holds:
 
 **Phase 0 Kit** (read 2026-12-19): the Creed; an 80-minute weekly format in seven parts
 (opening 5, arrival round 15, teaching 15, practice 25–30, commitments 10, support and
-feedback requests 10, close 5); an eight-week cycle; Host rules; a launch checklist (invite
+feedback requests 10, close 5), **now superseded by the curriculum's run sheet**; an
+eight-week cycle; Host rules; a launch checklist (invite
 10 to 14 to seat 7 to 12; decide at week 8); and an older copy of the Code of Conduct.
 
 **What the two documents leave unsettled** (found in the 2026-12-19 review):
-1. They give two different run sheets (80 minutes in seven parts; 90 minutes with a
-   report-back). A system that is to be duplicated needs one.
+1. ~~They give two different run sheets.~~ **Settled 2026-12-19:** the CEO chose the
+   curriculum's 90-minute run sheet. The Kit document itself still shows the 80-minute
+   format and has not been edited.
 2. Neither gives homework to do before the meeting, which the CEO asked for.
 3. The curriculum's run sheet has no accountability partner; the session standard asks for one.
 4. The curriculum says "commitment" for a member's weekly promise; the CEO's message says
@@ -122,6 +124,7 @@ feedback requests 10, close 5); an eight-week cycle; Host rules; a launch checkl
 | 2026-12-15 | First Dot: estimated start 2027-02-01. |
 | 2026-12-17 | Dots meet weekly, not monthly. THE DOTX is filed as a fictitious business name of WC Services LLC, a California LLC. |
 | 2026-12-19 | The goal (section 3), and that it is one Dot: "One Dot of 1000." The mentor board meets every Sunday at 6am Pacific. Systems are built as we go (section 2). |
+| 2026-12-19 | **The run sheet for every Dot is the 90-minute one in the 52-Week Curriculum**, which opens with each member reporting on last week's commitment. |
 
 Other standing terms: membership is $100 a month; the name is written "THE DOTX", with a
 space (the hashtags and the web address stay one word); `main` is the single branch of this
@@ -133,7 +136,8 @@ site does not name the founder, and the welcome emails keep his sign-off.
 **About the first Dot** — these come first, because session one is about six weeks away:
 1. The room, the day of the week and the hour. (An analysis he supplied assumes Thursday.)
 2. Who the first people are.
-3. Which run sheet is the one (section 5, point 1), and what the homework is.
+3. What the pre-meeting homework is, and whether the run sheet gains an accountability
+   partner (section 5, points 2 and 3).
 4. Whether to start the Twilio registration now; the carriers take days to weeks.
 
 **About one Dot of 1,000** (`north-star.md`): do all members meet in one place at one time;
@@ -232,4 +236,6 @@ A reminder is given once, as "Standard check (principle N, name): …", and then
 Add one dated line here whenever a decision or a fact changes between full reviews; fold the
 lines into the sections above at the next one.
 
-- 2026-12-19 — Summary first written. Nothing to add yet.
+- 2026-12-19 — Summary first written.
+- 2026-12-19 — The CEO chose the run sheet: the curriculum's 90-minute one. Already folded
+  into sections 5, 6 and 7 above.
