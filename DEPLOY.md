@@ -1,5 +1,9 @@
 # Deploy runbook — thedotx.com on Heroku + GoDaddy
 
+> **Update, 2026-12-19:** this runbook was written when the work lived on the branch
+> `claude/life-purpose-movement-4j2zdx`. The app now deploys from **`main`**, the single
+> branch of this repository. Wherever a step names the old branch, use `main`.
+
 Goal: serve the front door (`web/`) on **Heroku**, then point the **GoDaddy** domain
 `thedotx.com` (and `www`) at the Heroku app with HTTPS.
 

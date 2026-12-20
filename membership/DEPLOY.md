@@ -1,5 +1,9 @@
 # Deploy the membership app to Heroku (test)
 
+> **Update, 2026-12-19:** this runbook was written when the work lived on the branch
+> `claude/life-purpose-movement-4j2zdx`. The app now deploys from **`main`**, the single
+> branch of this repository. Wherever a step names the old branch, use `main`.
+
 This stands up the Django membership app as **its own Heroku app**, separate from
 the live Node site, so nothing on www.thedotx.com changes. You'll test it at a
 `*.herokuapp.com` URL. Everything here is verified to boot in production mode

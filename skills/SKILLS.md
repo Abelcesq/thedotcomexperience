@@ -31,7 +31,7 @@ as an invocable Claude Code skill under [`.claude/skills/`](../.claude/skills/).
 ## Skill: `mentor-board`
 - **Implementation:** [`.claude/skills/mentor-board/SKILL.md`](../.claude/skills/mentor-board/SKILL.md)
 - **What it does:** Runs the weekly mentor session. The nine advisers review the CEO's week
-  against his declared goal (1,000 members in Sacramento by 2027-12-31), check last week's
+  against his declared goal (one Dot of 1,000 members in Sacramento by 2027-12-31), check last week's
   commitments, review each system's progress toward being run by members, score the latest Dot
   session against the threshold of excellence, coach and challenge him in their own voices,
   and propose at most three commitments for the week ahead.
@@ -39,10 +39,15 @@ as an invocable Claude Code skill under [`.claude/skills/`](../.claude/skills/).
   without invention, says the hard thing, and ends with a short check-in. Every session is
   recorded, so the next one starts from fact. Over time: commitments kept, systems moving to
   member-run, and the ladder of checkpoints met or honestly reported as missed.
-- **Inputs:** `projects/the-dot-com-experience/mentor-board/` (north star, session standard,
-  systems, scorecard, commitments, past sessions); the Standard of Excellence; the inversion
-  analysis; the CEO's check-in answers.
-- **Schedule:** every Sunday, ready by 6:00am Pacific (a scheduled task opens a new session).
+- **Inputs:** `projects/the-dot-com-experience/mentor-board/`: the board summary (the record
+  to date, read first), the mentor voice cards, north star, session standard, systems,
+  scorecard, commitments and the latest session record; plus the CEO's check-in answers. It
+  does not re-read the rest of the repository each week; a full review is done every
+  thirteenth session or when the CEO asks.
+- **Also writes:** `mentor-board/playbook/`, the written version of each system, added only
+  after the CEO or a member has done the thing and reported it.
+- **Schedule:** every Sunday, ready by 6:00am Pacific (a scheduled task wakes the standing
+  session "THE DOTX Mentor Board").
 - **Relates to:** Uses the same nine profiles as `board-of-directors`, which advises on a
   single decision; this skill reviews the CEO and the week. Applies the Standard of Excellence.
   Feeds `dashboard.md`.
