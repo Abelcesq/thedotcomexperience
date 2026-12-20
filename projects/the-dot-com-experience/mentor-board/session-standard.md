@@ -51,7 +51,7 @@ It does not ask for all of them at once.
 
 ## Not yet decided
 
-- ~~Which run sheet is the one (line 7).~~ **Decided by the CEO, 2026-12-19:** the 90-minute run sheet in the 52-Week Curriculum (settle, the Creed, a report-back on last week's commitment, the teaching, circle conversation, commitments, close, with set-up and reset shared by members). The 80-minute format in the Phase 0 Kit is superseded. Not yet run in a room; session one is the first test.
+- ~~Which run sheet is the one (line 7).~~ **Decided by the CEO, 2026-12-19:** the 90-minute run sheet in the 52-Week Curriculum (settle, the Creed, a report-back on last week's commitment, the teaching, circle conversation, commitments, close, with set-up and reset shared by members). The 80-minute format in the Phase 0 Kit was replaced with this run sheet the same day. Not yet run in a room; session one is the first test.
 - What the pre-meeting homework is (line 2). Both documents give a weekly practice question and commitment prompt, but nothing to do beforehand.
 - The accountability partner (line 10). The curriculum's run sheet does not assign one. Either the run sheet gains a partner or this line is dropped; the CEO decides.
 - "Declaration" in lines 3, 9, 11 and 14 means the member's own promise for the week, which the curriculum calls a "commitment" and writes as "When [situation], I will [action]".

@@ -95,22 +95,27 @@ It also holds:
   a ten-statement self-rating at joining and at weeks 13, 26, 39 and 52. The founder reviews
   the first Dot's first 13 weeks before chartering the next.
 
-**Phase 0 Kit** (read 2026-12-19): the Creed; an 80-minute weekly format in seven parts
-(opening 5, arrival round 15, teaching 15, practice 25–30, commitments 10, support and
-feedback requests 10, close 5), **now superseded by the curriculum's run sheet**; an
-eight-week cycle; Host rules; a launch checklist (invite
-10 to 14 to seat 7 to 12; decide at week 8); and an older copy of the Code of Conduct.
+**Phase 0 Kit** (read 2026-12-19; updated that day at the CEO's instruction): the Creed; the
+same 90-minute run sheet as the curriculum; an eight-week cycle of reflections; Host rules;
+the Code of Conduct, now word for word the published ten items; integrity commitments; a
+section on faith; and a launch checklist (invite 10 to 14 to seat 7 to 12; decide at week
+8). Its earlier 80-minute format in seven parts was replaced. That format had two things
+the 90-minute sheet does not: working the week's question in pairs, and a ten-minute
+"support and feedback requests" part. Both are in the document's history if the CEO wants
+them back.
 
 **What the two documents leave unsettled** (found in the 2026-12-19 review):
 1. ~~They give two different run sheets.~~ **Settled 2026-12-19:** the CEO chose the
-   curriculum's 90-minute run sheet. The Kit document itself still shows the 80-minute
-   format and has not been edited.
+   curriculum's 90-minute run sheet, and the Kit now shows it too.
 2. Neither gives homework to do before the meeting, which the CEO asked for.
 3. The curriculum's run sheet has no accountability partner; the session standard asks for one.
 4. The curriculum says "commitment" for a member's weekly promise; the CEO's message says
    "declarations". The board treats them as the same thing until he says otherwise.
-5. The run sheets fit a circle of about a dozen. One Dot of 1,000 means many circles in one
+5. The run sheet fits a circle of about a dozen. One Dot of 1,000 means many circles in one
    Dot (`north-star.md`).
+6. The Kit's eight-week cycle and the curriculum's 52 weeks pair the Creed lines in a
+   different order, and the Kit's checklist still says to run weeks 1 to 8 and decide at
+   week 8. Which reflection session one uses is not decided.
 
 ## 6. Decisions the CEO has made
 
@@ -152,8 +157,7 @@ who have stayed 90 days or more); what the $100 buys that a room cannot arrange 
 **Housekeeping on record:** a branch not yet merged (`claude/log-c-corp-decision`) records
 "Entity decided: for-profit C-corporation, not a nonprofit (CEO, 2026-12-09)", while a draft
 exemption application (FTB Form 3500) was prepared on 2026-12-15 — the two point different
-ways and which entity files is not recorded; the Kit's Code of Conduct is older than the
-published one; marketing email needs a postal address in its footer; two email-service keys
+ways and which entity files is not recorded; marketing email needs a postal address in its footer; two email-service keys
 were due to be replaced; the Skool address still reads "comp"; the wording of his "water over
 a rock" principle is unconfirmed; his weekly hours and budget.
 
@@ -239,3 +243,5 @@ lines into the sections above at the next one.
 - 2026-12-19 — Summary first written.
 - 2026-12-19 — The CEO chose the run sheet: the curriculum's 90-minute one. Already folded
   into sections 5, 6 and 7 above.
+- 2026-12-19 — At the CEO's instruction the Phase 0 Kit was updated: 90-minute run sheet in,
+  Code of Conduct matched to the published one. Already folded into section 5.

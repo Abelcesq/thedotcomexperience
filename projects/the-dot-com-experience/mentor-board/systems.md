@@ -23,7 +23,7 @@ well by hand builds the wrong thing — and with one to ten members, by hand is 
 
 | # | System | Stage | What exists today | Next step |
 | --- | --- | --- | --- | --- |
-| 1 | **The Dot session format** | 2 | Written, and the one version chosen: the **90-minute run sheet in the 52-Week Reflection Curriculum** (CEO, 2026-12-19), with a year of weekly reflections behind it. It opens with each member reporting on last week's commitment. The 80-minute format in the Phase 0 Kit is superseded; the Kit document still shows it. Both are Claude docs, outside this repository. Never yet run in a room. | Run it. Session one tests it. Bring the Kit in line when the CEO asks. |
+| 1 | **The Dot session format** | 2 | Written, and the one version chosen: the **90-minute run sheet in the 52-Week Reflection Curriculum** (CEO, 2026-12-19), with a year of weekly reflections behind it. It opens with each member reporting on last week's commitment. The Phase 0 Kit was updated the same day to show the same run sheet. Both are Claude docs, outside this repository. Never yet run in a room. | Run it. Session one tests it. |
 | 2 | **Place and time** | 0 | Not decided. The site says a Dot is "forming" in Sacramento. The goal is one Dot of 1,000 (CEO, 2026-12-19), so the room must be able to grow, or be replaced, several times in the year. | Choose the first room, the day and the hour; list the rooms that hold 40, 150, 400 and 1,000. |
 | 3 | **First members** (1–10) | 0 | No members yet. | Name the first people and invite them personally. |
 | 4 | **Joining and paying** | 3 | Live: members.thedotx.com, $100 a month by card, Member IDs. Not yet used by a real member. A Dot's seat limit defaults to 12 and can be raised; the tiers assume 30 members per Ambassador. | Test with the first member, end to end. |
@@ -36,13 +36,13 @@ well by hand builds the wrong thing — and with one to ten members, by hand is 
 | 11 | **Attendance and follow-up** of anyone absent | 0 | The curriculum has the Host note who missed a session, and tracks members still attending and paying at 4, 13, 26 and 52 weeks. Who contacts an absent member, and when, is not defined. | A member, not the Host, makes the call. |
 | 12 | **Host playbook** — how a member learns to run a Dot | 2 | Written: Host rules in the Phase 0 Kit, and a Host guide in the curriculum (what to do before every session, how to run the room, the Code of Conduct in practice). It says the Host "is not a teacher, guru or counselor" and does the reflection with the members. No member has yet learned from it. One Dot of 1,000 needs about 84 to 125 circle leaders. | Add notes from the CEO's own first sessions; then hand it to one member. |
 | 13 | **Host rewards** | 0 | A multi-level design exists; not reviewed by counsel, not built, not payable. | The CEO's decision, then counsel. |
-| 14 | **Safety and conduct** in the room | 2 | Code of Conduct and Terms are published. The curriculum has written crisis steps (pause and speak privately, no promise of secrecy where safety is at stake, 911 if in danger, otherwise 988, follow up within 24 hours, report to leadership) and tells the Host to confirm that liability insurance covers the venue. Whether insurance is in place: not reported. The Kit's copy of the Code of Conduct is older than the published one. | Bring the Kit's Code of Conduct in line with the published Terms; confirm insurance before session one. |
+| 14 | **Safety and conduct** in the room | 2 | Code of Conduct and Terms are published. The curriculum has written crisis steps (pause and speak privately, no promise of secrecy where safety is at stake, 911 if in danger, otherwise 988, follow up within 24 hours, report to leadership) and tells the Host to confirm that liability insurance covers the venue. Whether insurance is in place: not reported. The Kit's copy of the Code of Conduct was matched to the published one on 2026-12-19. | Confirm insurance before session one. |
 
 ## Where the written material lives
 
 | Document | What it holds | Link |
 | --- | --- | --- |
-| Phase 0 Kit | Creed, weekly format, eight-week cycle, Code of Conduct, integrity commitments, launch checklist | <https://claude.ai/artifact/Edo27tA4fgWtwecQJT2u1W> |
+| Phase 0 Kit | Creed, the 90-minute run sheet, an eight-week cycle of reflections, Code of Conduct, integrity commitments, launch checklist | <https://claude.ai/artifact/Edo27tA4fgWtwecQJT2u1W> |
 | 52-Week Reflection Curriculum | The full year of weekly reflections, a 90-minute run sheet, the Host guide, crisis steps, three measures of progress | <https://claude.ai/artifact/U2hJcfyZtcnupcMMo13Duk> |
 
 These are the CEO's private Claude docs. The Sunday session cannot open them; both were read

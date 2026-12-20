@@ -43,6 +43,10 @@ framing were locked on 2026-06-29.)*
 6. Still unanswered since June: hours a week and budget.
 
 ## Recent activity
+- 2026-12-19 — **Phase 0 Kit updated** at the CEO's instruction: its 80-minute format replaced
+  with the 90-minute run sheet, and its Code of Conduct matched word for word to the
+  published ten items. Not changed: its eight-week cycle of reflections and its launch
+  checklist, which still speak of weeks 1 to 8.
 - 2026-12-19 — **Run sheet decided by the CEO:** every Dot uses the 90-minute run sheet in the
   52-Week Curriculum, which opens with each member reporting on last week's commitment. The
   80-minute format in the Phase 0 Kit is superseded.
