@@ -20,21 +20,36 @@
 | Audience / list | 🟡 | IG + X presence underway; capture now owned in MailerLite. Next: drive traffic + a welcome automation. |
 | Member platform | 🟢 **LIVE** | members.thedotx.com (Django, Heroku `thedotx-members`): accounts, $100/mo Stripe billing on the 1st, Member IDs, four tiers, org report, directory, connections, messages, profile photos. |
 | Compensation plan | 🔴 | Designed (Charter docs) but **not built and not payable** until an FTC/direct-selling attorney and CA employment counsel review it. |
-| Offer / events | 🔴 | First in-person event not yet defined — the moat, Phase 3+. |
+| Offer / events | 🔴 | First Dot estimated 2027-02-01 (CEO). Room, day, hour and first people not decided; a written format exists in two versions and has not been run in a room. |
 
 ## Current focus
-**Drive the funnel:** Instagram + X (awareness) → **thedotx.com** (front door, LIVE) → **Skool**.
-Next concrete steps: wire email capture to an owned list (Formspree), define the IG/X→Skool
-bridge (standard CTA + launch posts), and scope the first local event.
+**The first Dot** (CEO, 2026-12-19): one Dot of 1,000 paying members in Sacramento by
+2027-12-31, starting with 1 to 10 members on an estimated 2027-02-01. Paying members: 0. Dot
+sessions held: 0. The weekly mentor board tracks it; the record to date is
+`mentor-board/board-summary.md`.
+The funnel that feeds it is unchanged: Instagram + X → **thedotx.com** → **Skool**.
 
 ## Top open decisions for the CEO
-1. First audience + the exact pain.
-2. Lead with content / program / merch — and order.
-3. The one primary 12-month "win" metric.
-4. Time/week + any budget.
-5. Faith framing: explicit / friendly / universal.
+*(Rewritten 2026-12-19. The June list is closed: audience, what to lead with and faith
+framing were locked on 2026-06-29.)*
+1. The first Dot's room, day of the week and hour, and who the first people are.
+2. Which of the two written run sheets is the one, and what the pre-meeting homework is.
+3. Whether to start the Twilio registration for text reminders now (carriers take days to weeks).
+4. One Dot of 1,000: do all meet at one place and time; circle size and who leads each;
+   what is copied to the next city; how the site describes a Dot.
+5. From the inversion analysis: the feature freeze, Host pay, where membership is sold, the
+   one 12-month measure, and what the $100 buys that a room cannot arrange for itself.
+6. Still unanswered since June: hours a week and budget.
 
 ## Recent activity
+- 2026-12-19 — **Board summary.** Every Markdown file and both of the CEO's program documents
+  were read in full and condensed into `mentor-board/board-summary.md`, with a voice card for
+  each mentor (`mentors.md`). Sunday sessions now start from the summary and read only what
+  changed, with a full review every thirteenth session. The CEO's note recorded: systems are
+  built as we go, toward Dots that run from the curriculum without depending on any one
+  person; a `playbook/` folder holds each system once it has been done and reported. Found
+  in the review: the two written run sheets differ (80 and 90 minutes), neither has
+  pre-meeting homework, and the curriculum's has no accountability partner.
 - 2026-12-19 — **Goal clarified by the CEO: one Dot of 1,000**, not many small Dots. Recorded in
   `mentor-board/north-star.md` with what it changes (format, circle leaders, the room, site
   wording) and four questions still open for him.

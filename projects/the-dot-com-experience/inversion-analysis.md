@@ -98,6 +98,15 @@ produce failure, then refused to go there. His summary of the approach was that 
 know where he was going to die so he would never go there, and that he and Buffett got
 further by reliably avoiding stupidity than by seeking brilliance.
 
+**In his own telling** (added 2026-12-19 from a transcript the CEO supplied; paraphrased).
+As a weather officer in the Second World War his job was to clear pilots to fly. He asked
+what would be the easy way to kill them, found two answers — icing the aircraft could not
+handle, and running out of fuel before a safe landing — and resolved to stay far from both.
+He adds two habits: go back and forth between what you want and what you want to avoid; and,
+crediting Peter Kaufman, look from the top down and from the bottom up, asking how you could
+hurt the people you are trying to help. For THE DOTX the second habit means checking every
+system from the CEO's chair and from the chair of a new member on their first night.
+
 Six of his tools do the work here:
 
 - **Incentives first.** People do what they are paid to do, whatever they are told to do.
@@ -432,5 +441,7 @@ Notes on the figures:
 - The second analysis was supplied by the CEO on 2026-12-13 (short form) and 2026-12-14 (full);
   its author is not recorded here. Its figures (500 metro areas, 10,000 members a city,
   $100–$300 per corporate seat, 10–15% monthly cancellations) are its assumptions and were
-  not checked. It ends with a link to a video of Munger on inversion, which could not be
-  opened from this workspace.
+  not checked. It ends with a link to a video of Munger on inversion
+  (<https://www.youtube.com/watch?v=K_vFpa0v3Wg>), which cannot be opened from this workspace;
+  the CEO supplied its transcript on 2026-12-19 and section 3 now summarizes it. The CEO sent
+  the full analysis again that day; nothing in it differs from what is merged here.

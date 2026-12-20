@@ -51,7 +51,9 @@ It does not ask for all of them at once.
 
 ## Not yet decided
 
-- The format is written (Phase 0 Kit, about 80 minutes) but has never been run in a room. Session one is its first test.
-- What the pre-meeting homework is (line 2). The Kit has a weekly practice question and commitment prompt, but nothing to do beforehand.
+- **Which run sheet is the one (line 7).** Two are written and they differ: the Phase 0 Kit (80 minutes, seven parts) and the 52-Week Curriculum (90 minutes: settle, the Creed, a report-back on last week's commitment, the teaching, circle conversation, commitments, close, with set-up and reset shared by members). A format that is to be duplicated needs one. PM's recommendation: the curriculum's, because it opens with the report-back that line 11 asks for and its Host guide, crisis steps and measures are written around it. The CEO decides. Until he does, line 7 is scored against whichever he says he ran. Neither has been run in a room; session one is the first test.
+- What the pre-meeting homework is (line 2). Both documents give a weekly practice question and commitment prompt, but nothing to do beforehand.
+- The accountability partner (line 10). The curriculum's run sheet does not assign one. Either the run sheet gains a partner or this line is dropped; the CEO decides.
+- "Declaration" in lines 3, 9, 11 and 14 means the member's own promise for the week, which the curriculum calls a "commitment" and writes as "When [situation], I will [action]".
 - The day and hour of the weekly session.
 - How line 8 ("every person was heard") is kept as the one Dot grows toward 1,000 (CEO's goal, 2026-12-19). The written format gives each person a turn, which works for about a dozen; beyond that it needs small circles inside the Dot, each with its own leader. Until the CEO decides otherwise, the board scores lines 8 to 11 circle by circle.

@@ -63,7 +63,7 @@ Manager**, not the decision-maker. A **Virtual Board of Directors** (see
 │       ├── clarity.md        ← purpose / current state / end goal / realism (Step 1)
 │       ├── roadmap.md        ← phased plan
 │       ├── command-center.md ← the day-to-day operating system (Step 4)
-│       ├── mentor-board/     ← the CEO's goal, session standard, systems, scorecard, weekly sessions
+│       ├── mentor-board/     ← the CEO's goal, board summary, session standard, systems, playbook, weekly sessions
 │       └── dashboard.md      ← live status placeholder
 └── web/                      ← AI-discoverable site assets (robots.txt, llms.txt, plan)
 ```
@@ -91,6 +91,10 @@ project records, including the weekly mentor sessions, are committed to it.
 7. If it is the Sunday session, or the CEO asks for a mentor session or whether he is on
    track, invoke the `mentor-board` skill. The CEO's goal and declarations are in
    `projects/the-dot-com-experience/mentor-board/north-star.md`.
+   **A mentor session skips steps 2–4 above.** It starts from
+   `projects/the-dot-com-experience/mentor-board/board-summary.md`, which condenses those
+   files, and reads only what has changed since (CEO, 2026-12-19: the board should update
+   from the last session, not re-read old records). The skill's own reading list governs.
 
 ---
 

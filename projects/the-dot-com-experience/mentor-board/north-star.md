@@ -27,6 +27,20 @@ First Dot: estimated start **2027-02-01** (CEO, 2026-12-15). Place and first peo
 > "…act as my mentors and challenge and coach me and to be a threshold of excellence to inspire
 > me to provide the very best product and connection experience possible at every dot session."
 
+Added by the CEO on 2026-12-19:
+
+> "…since there are no members yet, we will need to create and develop and systematize as we
+> go. This is part of the purpose of board to track and document my progress and guide me in
+> creating the systems necessary to duplicate and have the dots run systematically through
+> curriculum with very little dependance on any one person or coach or leader (as indictated
+> in the google inversion analysis."
+
+What that asks of the board (PM's reading): nothing is built ahead of the work. Each thing
+the CEO does by hand is reported on Sunday, written down in `playbook/`, and then handed to a
+member. The curriculum and the written format carry the session, so that no Dot depends on
+one person. The test, for every system: if the CEO, a Host or any one leader were away for a
+month, would it still happen?
+
 ---
 
 ## What the goal means
