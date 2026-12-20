@@ -4,14 +4,14 @@
 > rhythm in `command-center.md`. A future portfolio-level manager reads this for a 30-second
 > roll-up.
 
-**Last updated:** 2026-11-13 · **Updated by:** Claude (PM) · **Phase:** 2 (front door LIVE; building audience → Skool)
+**Last updated:** 2026-12-19 · **Updated by:** Claude (PM) · **Phase:** 2 (front door LIVE; building audience → Skool)
 
 ## Status at a glance
 | Pillar | State | Note |
 | --- | --- | --- |
 | Governance (`CLAUDE.md`) | 🟢 | Chain of command live: CEO decides, board advises, PM executes. |
 | Knowledge | 🟢 | Structure + brand + 9 board profiles + canonical `foundation.md`. CEO profile has minor `[TODO]` gaps. |
-| Skills | 🟢 | `board-of-directors` + `continuously-improve` built and documented. |
+| Skills | 🟢 | `board-of-directors`, `continuously-improve` and `mentor-board` (weekly, Sundays 6am Pacific) built and documented. |
 | Project docs | 🟢 | PROJECT / clarity / roadmap / command-center complete. |
 | Discoverability | 🟢 | `llms.txt`, `robots.txt`, `sitemap.xml` + OG/JSON-LD shipped on the live site. |
 | Front door | 🟢 **LIVE** | Deployed on Heroku (app `thadotx`, Basic dyno) with HTTPS. Live on **www.thedotx.com** AND **www.thedotcomexperience.com** (both apexes forward to www). CTA → Skool. |
@@ -35,6 +35,11 @@ bridge (standard CTA + launch posts), and scope the first local event.
 5. Faith framing: explicit / friendly / universal.
 
 ## Recent activity
+- 2026-12-19 — **Mentor board set up.** The CEO declared the goal: the first Dot reaches
+  1,000 members in Sacramento by 2027-12-31, starting with a pilot of 1 to 10 members. New
+  `mentor-board` skill and a weekly session every Sunday at 6am Pacific; goal, session
+  standard (17 lines, draft), systems register (0 of 14 member-run) and scorecard are in
+  `mentor-board/`. Paying members: 0. Dot sessions held: 0.
 - 2026-11-13 — **Spam + security**: the public sign-up form now requires an emailed 6-digit
   code (bots were triggering welcome emails to strangers), with Google reCAPTCHA v3, a bot
   trap and rate limits; member signup gets the same plus optional Google Authenticator

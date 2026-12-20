@@ -63,9 +63,13 @@ Manager**, not the decision-maker. A **Virtual Board of Directors** (see
 │       ├── clarity.md        ← purpose / current state / end goal / realism (Step 1)
 │       ├── roadmap.md        ← phased plan
 │       ├── command-center.md ← the day-to-day operating system (Step 4)
+│       ├── mentor-board/     ← the CEO's goal, session standard, systems, scorecard, weekly sessions
 │       └── dashboard.md      ← live status placeholder
 └── web/                      ← AI-discoverable site assets (robots.txt, llms.txt, plan)
 ```
+
+**Branch:** `main` is the single trunk (CEO decision). Both live sites deploy from it, and
+project records, including the weekly mentor sessions, are committed to it.
 
 **The framework is three words: `knowledge`, `skills`, `projects`.**
 - **knowledge/** = everything Claude must understand before acting.
@@ -84,6 +88,9 @@ Manager**, not the decision-maker. A **Virtual Board of Directors** (see
 5. If a decision is pending, invoke the `board-of-directors` skill.
 6. If asked to audit/improve, invoke the `continuously-improve` skill (it re-reads all MD
    files first to rebuild context).
+7. If it is the Sunday session, or the CEO asks for a mentor session or whether he is on
+   track, invoke the `mentor-board` skill. The CEO's goal and declarations are in
+   `projects/the-dot-com-experience/mentor-board/north-star.md`.
 
 ---
 
@@ -117,7 +124,7 @@ portfolio manager can roll it up without re-deriving context.
 
 ## 6. What is real vs. aspirational right now
 
-- **Real (in this repo):** the container structure, the board profiles, the two skills,
+- **Real (in this repo):** the container structure, the board profiles, the three skills,
   the clarity/roadmap/command-center docs, and AI-discoverability assets.
 - **Aspirational / needs CEO decisions + budget:** hosted online platform running agents
   independent of a local drive, security hardening, live website/app/domain, paid tooling.

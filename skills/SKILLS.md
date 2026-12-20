@@ -28,6 +28,30 @@ as an invocable Claude Code skill under [`.claude/skills/`](../.claude/skills/).
 
 ---
 
+## Skill: `mentor-board`
+- **Implementation:** [`.claude/skills/mentor-board/SKILL.md`](../.claude/skills/mentor-board/SKILL.md)
+- **What it does:** Runs the weekly mentor session. The nine advisers review the CEO's week
+  against his declared goal (1,000 members in Sacramento by 2027-12-31), check last week's
+  commitments, review each system's progress toward being run by members, score the latest Dot
+  session against the threshold of excellence, coach and challenge him in their own voices,
+  and propose at most three commitments for the week ahead.
+- **What success looks like:** A brief the CEO can read in five minutes that states the facts
+  without invention, says the hard thing, and ends with a short check-in. Every session is
+  recorded, so the next one starts from fact. Over time: commitments kept, systems moving to
+  member-run, and the ladder of checkpoints met or honestly reported as missed.
+- **Inputs:** `projects/the-dot-com-experience/mentor-board/` (north star, session standard,
+  systems, scorecard, commitments, past sessions); the Standard of Excellence; the inversion
+  analysis; the CEO's check-in answers.
+- **Schedule:** every Sunday, ready by 6:00am Pacific (a scheduled task opens a new session).
+- **Relates to:** Uses the same nine profiles as `board-of-directors`, which advises on a
+  single decision; this skill reviews the CEO and the week. Applies the Standard of Excellence.
+  Feeds `dashboard.md`.
+- **Gotchas:** Never fill a blank with an estimate — write "not reported". Praise only what the
+  evidence shows. Do not let the session open new projects; it reviews, coaches and records.
+  The mentors never decide.
+
+---
+
 ## Skill: `continuously-improve`
 - **Implementation:** [`.claude/skills/continuously-improve/SKILL.md`](../.claude/skills/continuously-improve/SKILL.md)
 - **What it does:** Runs a full audit of the container. **First re-reads every MD file** to
@@ -49,7 +73,8 @@ as an invocable Claude Code skill under [`.claude/skills/`](../.claude/skills/).
   `knowledge/`, `projects/`, and `skills/`. No skill holds private state — the repo is the
   single source of truth, so nothing is "missed, ignored, or unaccounted for."
 - **`board-of-directors`** is the *decision* primitive; **`continuously-improve`** is the
-  *audit* primitive that calls it. Both report upward to the CEO through the chain of command
+  *audit* primitive that calls it; **`mentor-board`** is the *weekly accountability* primitive.
+  All report upward to the CEO through the chain of command
   in `CLAUDE.md`.
 
 ## Planned skills (not yet built — see roadmap)
