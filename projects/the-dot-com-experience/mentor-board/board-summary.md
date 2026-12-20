@@ -96,7 +96,8 @@ It also holds:
   the first Dot's first 13 weeks before chartering the next.
 
 **Phase 0 Kit** (read 2026-12-19; updated that day at the CEO's instruction): the Creed; the
-same 90-minute run sheet as the curriculum; an eight-week cycle of reflections; Host rules;
+same 90-minute run sheet as the curriculum; the 52-week schedule of reflections, with a
+link to the curriculum for each week's text; Host rules;
 the Code of Conduct, now word for word the published ten items; integrity commitments; a
 section on faith; and a launch checklist (invite 10 to 14 to seat 7 to 12; decide at week
 8). Its earlier 80-minute format in seven parts was replaced. That format had two things
@@ -113,9 +114,13 @@ them back.
    "declarations". The board treats them as the same thing until he says otherwise.
 5. The run sheet fits a circle of about a dozen. One Dot of 1,000 means many circles in one
    Dot (`north-star.md`).
-6. The Kit's eight-week cycle and the curriculum's 52 weeks pair the Creed lines in a
-   different order, and the Kit's checklist still says to run weeks 1 to 8 and decide at
-   week 8. Which reflection session one uses is not decided.
+6. ~~Which reflections the first Dot uses.~~ **Settled 2026-12-19:** the 52-week order. The
+   Kit's eight-week cycle was retired and replaced with the curriculum's schedule. By the
+   curriculum's own rule, if session one is the first Experience held in 2027 it is Week 1,
+   Connection × Being (PM's reading).
+7. The Kit's checklist still says "At week 8, decide: does the room work?" The curriculum
+   has the founder review the first 13 weeks, and the PM's proposed first gate is twelve.
+   One decision point is needed.
 
 ## 6. Decisions the CEO has made
 
@@ -130,6 +135,7 @@ them back.
 | 2026-12-17 | Dots meet weekly, not monthly. THE DOTX is filed as a fictitious business name of WC Services LLC, a California LLC. |
 | 2026-12-19 | The goal (section 3), and that it is one Dot: "One Dot of 1000." The mentor board meets every Sunday at 6am Pacific. Systems are built as we go (section 2). |
 | 2026-12-19 | **The run sheet for every Dot is the 90-minute one in the 52-Week Curriculum**, which opens with each member reporting on last week's commitment. |
+| 2026-12-19 | **The reflections follow the 52-week curriculum's order.** The Phase 0 Kit's eight-week cycle is retired. |
 
 Other standing terms: membership is $100 a month; the name is written "THE DOTX", with a
 space (the hashtags and the web address stay one word); `main` is the single branch of this
@@ -143,6 +149,7 @@ site does not name the founder, and the welcome emails keep his sign-off.
 2. Who the first people are.
 3. What the pre-meeting homework is, and whether the run sheet gains an accountability
    partner (section 5, points 2 and 3).
+5. The week at which he decides whether the room works: 8, 12 or 13 (section 5, point 7).
 4. Whether to start the Twilio registration now; the carriers take days to weeks.
 
 **About one Dot of 1,000** (`north-star.md`): do all members meet in one place at one time;
@@ -245,3 +252,5 @@ lines into the sections above at the next one.
   into sections 5, 6 and 7 above.
 - 2026-12-19 — At the CEO's instruction the Phase 0 Kit was updated: 90-minute run sheet in,
   Code of Conduct matched to the published one. Already folded into section 5.
+- 2026-12-19 — The CEO chose the 52-week order of reflections; the Kit's eight-week cycle was
+  replaced with the curriculum's schedule. Already folded into sections 5 and 6.

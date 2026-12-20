@@ -23,7 +23,7 @@ well by hand builds the wrong thing — and with one to ten members, by hand is 
 
 | # | System | Stage | What exists today | Next step |
 | --- | --- | --- | --- | --- |
-| 1 | **The Dot session format** | 2 | Written, and the one version chosen: the **90-minute run sheet in the 52-Week Reflection Curriculum** (CEO, 2026-12-19), with a year of weekly reflections behind it. It opens with each member reporting on last week's commitment. The Phase 0 Kit was updated the same day to show the same run sheet. Both are Claude docs, outside this repository. Never yet run in a room. | Run it. Session one tests it. |
+| 1 | **The Dot session format** | 2 | Written, and the one version chosen: the **90-minute run sheet in the 52-Week Reflection Curriculum** (CEO, 2026-12-19), with a year of weekly reflections behind it, followed in the curriculum's order (CEO, 2026-12-19; the Kit's eight-week cycle is retired). It opens with each member reporting on last week's commitment. The Phase 0 Kit was updated the same day to show the same run sheet. Both are Claude docs, outside this repository. Never yet run in a room. | Run it. Session one tests it. |
 | 2 | **Place and time** | 0 | Not decided. The site says a Dot is "forming" in Sacramento. The goal is one Dot of 1,000 (CEO, 2026-12-19), so the room must be able to grow, or be replaced, several times in the year. | Choose the first room, the day and the hour; list the rooms that hold 40, 150, 400 and 1,000. |
 | 3 | **First members** (1–10) | 0 | No members yet. | Name the first people and invite them personally. |
 | 4 | **Joining and paying** | 3 | Live: members.thedotx.com, $100 a month by card, Member IDs. Not yet used by a real member. A Dot's seat limit defaults to 12 and can be raised; the tiers assume 30 members per Ambassador. | Test with the first member, end to end. |
@@ -42,7 +42,7 @@ well by hand builds the wrong thing — and with one to ten members, by hand is 
 
 | Document | What it holds | Link |
 | --- | --- | --- |
-| Phase 0 Kit | Creed, the 90-minute run sheet, an eight-week cycle of reflections, Code of Conduct, integrity commitments, launch checklist | <https://claude.ai/artifact/Edo27tA4fgWtwecQJT2u1W> |
+| Phase 0 Kit | Creed, the 90-minute run sheet, the 52-week schedule of reflections, Code of Conduct, integrity commitments, launch checklist | <https://claude.ai/artifact/Edo27tA4fgWtwecQJT2u1W> |
 | 52-Week Reflection Curriculum | The full year of weekly reflections, a 90-minute run sheet, the Host guide, crisis steps, three measures of progress | <https://claude.ai/artifact/U2hJcfyZtcnupcMMo13Duk> |
 
 These are the CEO's private Claude docs. The Sunday session cannot open them; both were read

@@ -43,6 +43,10 @@ framing were locked on 2026-06-29.)*
 6. Still unanswered since June: hours a week and budget.
 
 ## Recent activity
+- 2026-12-19 — **Reflections decided by the CEO:** every Dot follows the 52-week curriculum's
+  order. The Phase 0 Kit's eight-week cycle was retired and replaced with the curriculum's
+  schedule. Still open: the Kit's checklist decides "at week 8", the curriculum reviews at
+  13 weeks.
 - 2026-12-19 — **Phase 0 Kit updated** at the CEO's instruction: its 80-minute format replaced
   with the 90-minute run sheet, and its Code of Conduct matched word for word to the
   published ten items. Not changed: its eight-week cycle of reflections and its launch
