@@ -4,7 +4,7 @@ One file per mentor session, named `YYYY-MM-DD.md` by the Pacific date. Each hol
 the CEO read, which mentors spoke, the full detail behind the brief, and his answers to the
 check-in once he gives them.
 
-No sessions held yet. The first is Sunday 2026-12-20.
+Sessions held: 1. Latest: [`2026-12-20.md`](2026-12-20.md).
 
 Only the most recent record is read at the next session. Every earlier session is one line
 in [`../board-summary.md`](../board-summary.md), section 11.

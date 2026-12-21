@@ -6,7 +6,7 @@
 > record — then only what has changed since (the `mentor-board` skill, step 1, says how).
 >
 > **Last full review of every file:** 2026-12-19 (Pacific), by the PM, at the CEO's request.
-> **Mentor sessions folded in:** none yet. The first is Sunday 2026-12-20.
+> **Mentor sessions folded in:** session 1 (2026-12-20).
 > **Next full review due:** session 13, or sooner if the CEO asks.
 >
 > Nothing here is new fact. If this file and a source file disagree, the source file wins and
@@ -50,7 +50,7 @@ the ladder of checkpoints and his declarations: `north-star.md`.
 | Dot sessions held | 0 |
 | First Dot | Estimated 2027-02-01 (a Monday). Room, day, hour and first people: not decided. |
 | Systems run by members | 0 of 14 (`systems.md`) |
-| Commitments to the board | None made yet |
+| Commitments to the board | Three proposed on 2026-12-20; none accepted yet |
 | The CEO's weekly hours and budget | Never stated (asked since June 2026) |
 
 **Built and live:** www.thedotx.com (home, About, Community, Terms, Privacy); a sign-up form
@@ -240,7 +240,7 @@ A reminder is given once, as "Standard check (principle N, name): …", and then
 
 | # | Date | Who spoke | What was reported | What was committed |
 | --- | --- | --- | --- | --- |
-| | | | | |
+| 1 | 2026-12-20 | Munger, Hill, Rohn, Marcus Aurelius | Nothing new: 0 members, 0 sessions, readiness 1 of 7. Finding: 19 commits to the public site and 10 to the member site in seven days while room and people stayed undecided. Standard check given (principle 3). Bottleneck: system 2, Place and time. | Proposed, awaiting the CEO: (1) room, day and hour by 12-26; (2) list of 10 to 14 names, three invited, by 12-26; (3) weekly hours and monthly budget stated 12-27. Asked: Twilio now or by hand; insurance; the meaning of "member" and "reached". |
 
 ## 12. Changes since the last full review
 
@@ -263,3 +263,5 @@ lines into the sections above at the next one.
   of the Code exists on Skool, in the Advisory Board charter, the Build Spec or the Ambassador
   framework. Rule from now on: the Terms page is the one source; every other place links to it
   or copies it word for word.
+- 2026-12-20 — Session 1 held. No new fact reported; three commitments proposed. The CEO's
+  answers to the check-in: not yet given.

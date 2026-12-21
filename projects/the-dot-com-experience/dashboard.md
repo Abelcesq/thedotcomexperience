@@ -47,6 +47,7 @@ framing were locked on 2026-06-29.)*
   "Volunteer" throughout; the Company is named as WC Services LLC, doing business as THE DOTX
   (The Dot Com Experience), with the note for counsel on structure kept; "forfeiture of unpaid
   fees" removed from the dues duty because the role is unpaid.
+- 2026-12-20 — **Mentor board, session 1.** 0 members, 0 sessions, readiness 1 of 7; bottleneck is the room, day and hour. Three commitments proposed, awaiting the CEO's answers (`mentor-board/sessions/2026-12-20.md`).
 - 2026-12-20 — **Code of Conduct made consistent everywhere (CEO: the website is the most
   current version).** The ten published items are now the wording in the Phase 0 Kit, the
   52-Week Curriculum's Host guide, the Charter Agreements draft (renamed from "Code of
