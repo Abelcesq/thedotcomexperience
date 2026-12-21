@@ -43,6 +43,10 @@ framing were locked on 2026-06-29.)*
 6. Still unanswered since June: hours a week and budget.
 
 ## Recent activity
+- 2026-12-21 — **Charter Agreements draft cleaned up (CEO approved).** "Operator" is now
+  "Volunteer" throughout; the Company is named as WC Services LLC, doing business as THE DOTX
+  (The Dot Com Experience), with the note for counsel on structure kept; "forfeiture of unpaid
+  fees" removed from the dues duty because the role is unpaid.
 - 2026-12-20 — **Code of Conduct made consistent everywhere (CEO: the website is the most
   current version).** The ten published items are now the wording in the Phase 0 Kit, the
   52-Week Curriculum's Host guide, the Charter Agreements draft (renamed from "Code of
