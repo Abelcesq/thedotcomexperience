@@ -19,7 +19,8 @@
 | Email capture | 🟢 **LIVE** | Form → Heroku → **MailerLite** (owned list, free ≤1,000). Verified end-to-end (test subscriber landed). |
 | Audience / list | 🟡 | IG + X presence underway; capture now owned in MailerLite. Next: drive traffic + a welcome automation. |
 | Member platform | 🟢 **LIVE** | members.thedotx.com (Django, Heroku `thedotx-members`): accounts, $100/mo Stripe billing on the 1st, Member IDs, four tiers, org report, directory, connections, messages, profile photos. |
-| Compensation plan | 🔴 | Designed (Charter docs) but **not built and not payable** until an FTC/direct-selling attorney and CA employment counsel review it. |
+| Entity | 🟡 | **Decided: for-profit C-corporation, not a nonprofit** (CEO, 2026-12-09). Today a DBA of WC Services LLC; convert once revenue starts, with a CPA setting the date. |
+| Compensation plan | 🔴 | Designed (Charter docs) but **not built and not payable** until an FTC/direct-selling attorney and CA employment counsel review it. As a for-profit, unpaid volunteer roles carry FLSA risk (DOL: no volunteering for for-profit employers). |
 | Offer / events | 🔴 | First Dot estimated 2027-02-01 (CEO). Room, day, hour and first people not decided. The run sheet is chosen (the curriculum's 90 minutes) and has not been run in a room. |
 
 ## Current focus
@@ -102,6 +103,13 @@ framing were locked on 2026-06-29.)*
   record while the platform kept growing; the next gate is one Dot run for twelve weeks.
   Five decisions are waiting on the CEO (feature freeze, first Dot date, pay plan, where to
   sell, the one 12-month measure).
+- 2026-12-09 — **Entity decided: C-corporation, not a nonprofit.** DOTX stays a DBA of WC
+  Services LLC until revenue starts, then converts. The attorney brief and the Ambassador
+  framework docs now say so and flag the for-profit volunteer question. **Curriculum of
+  record:** the 52-Week Reflection Curriculum (Claude doc), now with a 90-minute session run
+  sheet, Host guide (incl. crisis steps) and progress measures. **Code of Conduct:** members
+  agree to be in service to the meeting (room setup, leaving it clean and organized, making
+  sure every member has what the session needs), on the About page and Terms section 5.
 - 2026-11-19 — **Security review** (prompted by the NGINX2Root disclosures; nginx is not used
   here). Fixed: Express dependency advisories on the home site; signup limits could be dodged
   with a faked address header; member site moved from Django 5.1 (out of support) to 5.2 LTS;
